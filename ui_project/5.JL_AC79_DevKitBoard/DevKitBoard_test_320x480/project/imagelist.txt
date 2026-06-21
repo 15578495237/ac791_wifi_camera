@@ -1,0 +1,4 @@
+ppplay.png|C:/Users/ZPC20-015/Desktop/wl80/trunk/master/ui_project/5.JL_AC79_DevKitBoard/DevKitBoard_test/project/config/音乐界面/ppplay.pngbaskslash equal zero else
+config/音乐界面/ppplay.png
+pppause.png|C:/Users/ZPC20-015/Desktop/wl80/trunk/master/ui_project/5.JL_AC79_DevKitBoard/DevKitBoard_test/project/config/音乐界面/pppause.pngbaskslash equal zero else
+config/音乐界面/pppause.png

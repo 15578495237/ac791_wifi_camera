@@ -1,0 +1,2 @@
+232.png|C:/Users/ZPC20-015/Desktop/ui_project/3.ui_demo_wifi_camera/ui_320x240_test - ¸±±¾/project/config/232.pngbaskslash equal zero else
+config/232.png

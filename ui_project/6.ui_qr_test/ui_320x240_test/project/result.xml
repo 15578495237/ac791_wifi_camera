@@ -1,0 +1,20 @@
+﻿<?xml version="2.0" encoding="UTF-8"?>
+<Resbuilder>
+    <PageList>
+        <Page id="0">
+            <ColorList>
+                <Color id="0">55AAA5</Color>
+                <Color id="1">FF0000</Color>
+                <Color id="2">FFFF7F</Color>
+                <Color id="3">55FF7F</Color>
+                <Color id="4">000000</Color>
+                <Color id="5">FFFFFF</Color>
+                <Color id="6">AAFF00</Color>
+            </ColorList>
+            <PictureList>
+                <Picture fmt="OSD16" id="1">C:\Users\ZPC20-015\Desktop\wl80\trunk\master\ui_project\6.ui_test\ui_320x240_test\project\config\图片\back.png</Picture>
+            </PictureList>
+            <CellList/>
+        </Page>
+    </PageList>
+</Resbuilder>

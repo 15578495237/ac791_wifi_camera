@@ -1,0 +1,2877 @@
+Archive member included to satisfy reference by file (symbol)
+
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-atoi.o)
+                              objs/apps/wifi_camera/wifi/ctp_cmd.c.o (symbol from plugin) (atoi)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-index.o)
+                              objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin) (index)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memcmp.o)
+                              objs/apps/common/ui/lcd/lcd_ui_api.c.o (symbol from plugin) (memcmp)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-rindex.o)
+                              objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin) (rindex)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strchr.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-index.o) (strchr)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strcmp.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (strcmp)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strcpy.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (strcpy)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strlen.o)
+                              objs/apps/common/net/wifi_conf.c.o (symbol from plugin) (strlen)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strncmp.o)
+                              objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin) (strncmp)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strncpy.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (strncpy)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strrchr.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-rindex.o) (strrchr)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strstr.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (strstr)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtok_r.o)
+                              objs/apps/wifi_camera/wifi/ctp_cmd.c.o (symbol from plugin) (strtok_r)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtol.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-atoi.o) (_strtol_r)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtoul.o)
+                              objs/apps/wifi_camera/wifi/network_mssdp.c.o (symbol from plugin) (strtoul)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-ctype_.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtol.o) (__ctype_ptr__)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-impure.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtol.o) (_impure_ptr)
+../../../../cpu/wl82/liba/system.a(app_core.c.o)
+                              objs/apps/common/system/init.c.o (symbol from plugin) (app_core_msg_handler)
+../../../../cpu/wl82/liba/system.a(ASCII_lib.c.o)
+                              objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin) (ASCII_ToUpper)
+../../../../cpu/wl82/liba/system.a(circular_buf.c.o)
+                              objs/apps/wifi_camera/wifi/rt_talk_net.c.o (symbol from plugin) (cbuf_read)
+../../../../cpu/wl82/liba/system.a(hwi.c.o)
+                              objs/apps/common/system/init.c.o (symbol from plugin) (dump_cpu_irq_usage)
+../../../../cpu/wl82/liba/system.a(port.c.o)
+                              objs/apps/common/system/init.c.o (symbol from plugin) (cpu1_run_flag)
+../../../../cpu/wl82/liba/system.a(movable.c.o)
+                              objs/cpu/wl82/setup.c.o (symbol from plugin) (code_movable_init)
+../../../../cpu/wl82/liba/system.a(tasks.c.o)
+                              port.c.o (symbol from plugin) (xTaskSwitchContext)
+../../../../cpu/wl82/liba/system.a(main.c.o)
+                              tasks.c.o (symbol from plugin) (vApplicationIdleHook)
+../../../../cpu/wl82/liba/system.a(task_status.c.o)
+                              objs/apps/common/system/init.c.o (symbol from plugin) (get_task_state)
+../../../../cpu/wl82/liba/system.a(os_api.c.o)
+                              objs/apps/common/system/init.c.o (symbol from plugin) (os_init)
+../../../../cpu/wl82/liba/system.a(lbuf.c.o)
+                              objs/apps/common/ui/lcd_driver/lcd_data_driver.c.o (symbol from plugin) (lbuf_init)
+../../../../cpu/wl82/liba/system.a(malloc.c.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (malloc)
+../../../../cpu/wl82/liba/system.a(printf-stdarg.c.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (snprintf)
+../../../../cpu/wl82/liba/system.a(printf-user.c.o)
+                              objs/apps/common/camera/xc7011_dvp/xc7011.c.o (symbol from plugin) (put_u32hex)
+../../../../cpu/wl82/liba/system.a(puthex.c.o)
+                              objs/apps/common/net/wifi_conf.c.o (symbol from plugin) (putchar)
+../../../../cpu/wl82/liba/system.a(log.c.o)
+                              objs/apps/common/system/init.c.o (symbol from plugin) (log_flush)
+../../../../cpu/wl82/liba/system.a(server_core.c.o)
+                              objs/apps/common/ui/ui_action_video.c.o (symbol from plugin) (server_request)
+../../../../cpu/wl82/liba/system.a(task.c.o)
+                              os_api.c.o (symbol from plugin) (get_task_priority)
+../../../../cpu/wl82/liba/system.a(timer.c.o)
+                              objs/apps/common/system/init.c.o (symbol from plugin) (sys_timer_add)
+../../../../cpu/wl82/liba/system.a(wait_completion.c.o)
+                              objs/apps/wifi_camera/video_rec.c.o (symbol from plugin) (wait_completion)
+../../../../cpu/wl82/liba/system.a(sys_timer_task.c.o)
+                              objs/apps/common/system/init.c.o (symbol from plugin) (sys_timer_task_init)
+../../../../cpu/wl82/liba/system.a(port_asm.S.o)
+                              port.c.o (symbol from plugin) (vSoftwareInterruptISR)
+../../../../cpu/wl82/liba/system.a(movable.S.o)
+                              movable.c.o (symbol from plugin) (movable_swi_entry)
+../../../../cpu/wl82/liba/system.a(version.z.o)
+                              (lib_system_version)
+../../../../cpu/wl82/liba/system.a(port_overwrite.c.o)
+                              tasks.c.o (symbol from plugin) (vPortSuppressTicksAndSleep)
+../../../../cpu/wl82/liba/system.a(list.c.o)
+                              tasks.c.o (symbol from plugin) (vListInitialise)
+../../../../cpu/wl82/liba/system.a(queue.c.o)
+                              os_api.c.o (symbol from plugin) (xQueueGenericReset)
+../../../../cpu/wl82/liba/system.a(event_groups.c.o)
+                              os_api.c.o (symbol from plugin) (xEventGroupCreate)
+../../../../cpu/wl82/liba/system.a(fcvt.c.o)
+                              printf-stdarg.c.o (symbol from plugin) (ecvtbuf)
+../../../../cpu/wl82/liba/fs.a(vfs.c.o)
+                              objs/apps/common/system/device_mount.c.o (symbol from plugin) (mount)
+../../../../cpu/wl82/liba/fs.a(sdfile_new.c.o)
+                              (sdfile_vfs_ops)
+../../../../cpu/wl82/liba/fs.a(sdfile_ext.c.o)
+                              sdfile_new.c.o (symbol from plugin) (sdfile_ext_cpu_addr2flash_addr)
+../../../../cpu/wl82/liba/fs.a(fat_compact.c.o)
+                              vfs.c.o (symbol from plugin) (__fat_fscan_subpath_or_pre_dir)
+../../../../cpu/wl82/liba/fs.a(UTF8Unicode_conversion.c.o)
+                              fat_compact.c.o (symbol from plugin) (utf8_check)
+../../../../cpu/wl82/liba/fs.a(version.z.o)
+                              (lib_fs_version)
+../../../../cpu/wl82/liba/fs.a(mbr.c.o)
+                              fat_compact.c.o (symbol from plugin) (mbr_scan)
+../../../../cpu/wl82/liba/fs.a(tff.c.o)
+                              mbr.c.o (symbol from plugin) (ld_word_func)
+../../../../cpu/wl82/liba/fs.a(ffunicode.c.o)
+                              tff.c.o (symbol from plugin) (ff_w_toupper)
+../../../../cpu/wl82/liba/fs.a(ff_opr.c.o)
+                              fat_compact.c.o (symbol from plugin) (ff_update_saveinfo)
+../../../../cpu/wl82/liba/cfg_tool.a(vm.c.o)
+                              sdfile_new.c.o (symbol from plugin) (sfc_erase_zone)
+../../../../cpu/wl82/liba/cfg_tool.a(syscfg_api.c.o)
+                              objs/apps/common/config/user_cfg.c.o (symbol from plugin) (syscfg_read)
+../../../../cpu/wl82/liba/cfg_tool.a(version.z.o)
+                              (lib_cfg_tool_version)
+../../../../cpu/wl82/liba/cfg_tool.a(cfg_bin.c.o)
+                              syscfg_api.c.o (symbol from plugin) (syscfg_bin_enable)
+../../../../cpu/wl82/liba/cfg_tool.a(cfg_btif.c.o)
+                              syscfg_api.c.o (symbol from plugin) (syscfg_btif_enable)
+../../../../cpu/wl82/liba/event.a(event.c.o)
+                              app_core.c.o (symbol from plugin) (register_sys_event_handler)
+../../../../cpu/wl82/liba/event.a(key_event.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o (symbol from plugin) (key_event_disable)
+../../../../cpu/wl82/liba/event.a(device_event.c.o)
+                              objs/apps/common/system/power_manage.c.o (symbol from plugin) (device_event_notify)
+../../../../cpu/wl82/liba/event.a(version.z.o)
+                              (lib_event_version)
+../../../../cpu/wl82/liba/cpu.a(boot.c.o)
+                              sdfile_new.c.o (symbol from plugin) (boot_info)
+../../../../cpu/wl82/liba/cpu.a(uart.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (uart_init)
+../../../../cpu/wl82/liba/cpu.a(delay.c.o)
+                              objs/apps/common/camera/byd20a6/byd20a6.c.o (symbol from plugin) (delay)
+../../../../cpu/wl82/liba/cpu.a(wdt.c.o)
+                              objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin) (wdt_enable)
+../../../../cpu/wl82/liba/cpu.a(crc16.c.o)
+                              objs/cpu/wl82/setup.c.o (symbol from plugin) (__crc16_mutex_init)
+../../../../cpu/wl82/liba/cpu.a(clock.c.o)
+                              delay.c.o (symbol from plugin) (sys_clk_get)
+../../../../cpu/wl82/liba/cpu.a(encryption.c.o)
+                              os_api.c.o (symbol from plugin) (doe)
+../../../../cpu/wl82/liba/cpu.a(gpio.c.o)
+                              objs/apps/common/iic/software_iic.c.o (symbol from plugin) (gpio_port_lock)
+../../../../cpu/wl82/liba/cpu.a(rtc.c.o)
+                              gpio.c.o (symbol from plugin) (rtc_port_pr_in)
+../../../../cpu/wl82/liba/cpu.a(usb.c.o)
+                              objs/apps/common/usb/usb_config.c.o (symbol from plugin) (usb_sofie_enable)
+../../../../cpu/wl82/liba/cpu.a(timer.c.o)
+                              objs/apps/common/ui/lcd_driver/lcd_data_driver.c.o (symbol from plugin) (timer_get_ms)
+../../../../cpu/wl82/liba/cpu.a(sd.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (sdmmc_0_port_init)
+../../../../cpu/wl82/liba/cpu.a(spec_uart.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (uart_dev_ops)
+../../../../cpu/wl82/liba/cpu.a(spi0.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (spi_dev_ops)
+../../../../cpu/wl82/liba/cpu.a(lrc_hw.c.o)
+                              rtc.c.o (symbol from plugin) (__get_lrc_osc_hz)
+../../../../cpu/wl82/liba/cpu.a(p33.c.o)
+                              rtc.c.o (symbol from plugin) (p33_lock)
+../../../../cpu/wl82/liba/cpu.a(power_hw.c.o)
+                              objs/cpu/wl82/setup.c.o (symbol from plugin) (p33_io_latch_init)
+../../../../cpu/wl82/liba/cpu.a(power_wakeup.c.o)
+                              power_hw.c.o (symbol from plugin) (long_press_io_keep)
+../../../../cpu/wl82/liba/cpu.a(jpeg_codec.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/camera_demo.c.o (symbol from plugin) (mjpg_image_enc_open)
+../../../../cpu/wl82/liba/cpu.a(jpeg_encoder.c.o)
+                              jpeg_codec.c.o (symbol from plugin) (jpeg_encoder_reset_bits_rate)
+../../../../cpu/wl82/liba/cpu.a(jpeg_abr.c.o)
+                              jpeg_encoder.c.o (symbol from plugin) (jpeg_abr_init)
+../../../../cpu/wl82/liba/cpu.a(subdevice_spec_jpeg.c.o)
+                              (mjpg_spec_stream_subdev)
+../../../../cpu/wl82/liba/cpu.a(camera_driver.c.o)
+                              (camera_subdev)
+../../../../cpu/wl82/liba/cpu.a(camera_effect.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/camera_demo.c.o (symbol from plugin) (effect_init)
+../../../../cpu/wl82/liba/cpu.a(jpeg_decoder.c.o)
+                              jpeg_codec.c.o (symbol from plugin) (jpeg_decoder_init)
+../../../../cpu/wl82/liba/cpu.a(subdevice_uvc2jpeg.c.o)
+                              (uvc_subdev)
+../../../../cpu/wl82/liba/cpu.a(subdevice_djpeg.c.o)
+                              (djpeg_subdev)
+../../../../cpu/wl82/liba/cpu.a(dac.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (dac_early_init)
+../../../../cpu/wl82/liba/cpu.a(pwm.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (pwm_dev_ops)
+../../../../cpu/wl82/liba/cpu.a(pap.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (pap_dev_ops)
+../../../../cpu/wl82/liba/cpu.a(imd.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (imd_dev_ops)
+../../../../cpu/wl82/liba/cpu.a(emi.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (emi_dev_ops)
+../../../../cpu/wl82/liba/cpu.a(vm_sfc.c.o)
+                              movable.c.o (symbol from plugin) (icache_flush)
+../../../../cpu/wl82/liba/cpu.a(sdx_dev.c.o)
+                              objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin) (sd_dev_ops)
+../../../../cpu/wl82/liba/cpu.a(sdx_driver.c.o)
+                              sdx_dev.c.o (symbol from plugin) (sdx_init_card)
+../../../../cpu/wl82/liba/cpu.a(sdx_source.c.o)
+                              sdx_driver.c.o (symbol from plugin) (sdx_get_hi_jiffies)
+../../../../cpu/wl82/liba/cpu.a(otg.c.o)
+                              objs/apps/common/usb/usb_config.c.o (symbol from plugin) (usb_otg_suspend)
+../../../../cpu/wl82/liba/cpu.a(usb_phy.c.o)
+                              usb.c.o (symbol from plugin) (get_jiffies)
+../../../../cpu/wl82/liba/cpu.a(usb_setup.c.o)
+                              objs/apps/common/usb/usb_config.c.o (symbol from plugin) (usb_device2id)
+../../../../cpu/wl82/liba/cpu.a(descriptor.c.o)
+                              usb_setup.c.o (symbol from plugin) (get_device_descriptor)
+../../../../cpu/wl82/liba/cpu.a(video_device.c.o)
+                              subdevice_spec_jpeg.c.o (symbol from plugin) (video_buf_free_space)
+../../../../cpu/wl82/liba/cpu.a(videobuf.c.o)
+                              video_device.c.o (symbol from plugin) (videobuf_queue_init)
+../../../../cpu/wl82/liba/cpu.a(device_api.c.o)
+                              objs/apps/common/camera/byd20a6/byd20a6.c.o (symbol from plugin) (dev_open)
+../../../../cpu/wl82/liba/cpu.a(startup.S.o)
+                              (_start)
+../../../../cpu/wl82/liba/cpu.a(version.z.o)
+                              (lib_driver_version)
+../../../../cpu/wl82/liba/cpu.a(cache.c.o)
+                              power_hw.c.o (symbol from plugin) (flush_all_cache)
+../../../../cpu/wl82/liba/cpu.a(lp_timer_hw.c.o)
+                              power_hw.c.o (symbol from plugin) (__hw_nv_timer_get_time)
+../../../../cpu/wl82/liba/cpu.a(video.c.o)
+                              subdevice_spec_jpeg.c.o (symbol from plugin) (video_dec_request)
+../../../../cpu/wl82/liba/cpu.a(video_ppbuf.c.o)
+                              video_device.c.o (symbol from plugin) (video_ppbuf_reqbufs)
+../../../../cpu/wl82/liba/cpu.a(isc.c.o)
+                              video.c.o (symbol from plugin) (isc_sen_init)
+../../../../cpu/wl82/liba/cpu.a(osd.c.o)
+                              isc.c.o (symbol from plugin) (osd_init)
+../../../../cpu/wl82/liba/cpu.a(osd_font.c.o)
+                              osd.c.o (symbol from plugin) (osd_text_str)
+../../../../cpu/wl82/liba/cpu.a(osd_time.c.o)
+                              osd.c.o (symbol from plugin) (sys_time_format)
+../../../../cpu/wl82/liba/cpu.a(image_encode.c.o)
+                              video.c.o (symbol from plugin) (image_enc_get_s_attr)
+../../../../cpu/wl82/liba/cpu.a(dma.c.o)
+                              isc.c.o (symbol from plugin) (dma_copy_async)
+../../../../cpu/wl82/liba/update.a(download_loop.c.o)
+                              objs/apps/common/update/fs_update.c.o (symbol from plugin) (register_update_percent_info_callback_handle)
+../../../../cpu/wl82/liba/update.a(update_main.c.o)
+                              objs/apps/common/update/fs_update.c.o (symbol from plugin) (app_active_update_task_init)
+../../../../cpu/wl82/liba/update.a(flash_fs_api.c.o)
+                              objs/apps/common/update/update.c.o (symbol from plugin) (vm_reverse_addr_size_get)
+../../../../cpu/wl82/liba/update.a(dual_bank_passive_update.c.o)
+                              objs/apps/common/update/net_update.c.o (symbol from plugin) (get_target_udate_addr)
+../../../../cpu/wl82/liba/update.a(reserved_zone_update.c.o)
+                              download_loop.c.o (symbol from plugin) (reserved_zone_file_dual_bank_update_init)
+../../../../cpu/wl82/liba/update.a(dev_upgrade_api.c.o)
+                              download_loop.c.o (symbol from plugin) (get_app_boot_base_addr)
+../../../../cpu/wl82/liba/update.a(version.z.o)
+                              (lib_update_version)
+../../../../cpu/wl82/liba/update.a(encrypt_api.c.o)
+                              download_loop.c.o (symbol from plugin) (decode_data_by_user_key)
+../../../../cpu/wl82/liba/video_rec_server.a(video_server.c.o)
+                              (vpkg_fsys_ops)
+../../../../cpu/wl82/liba/video_rec_server.a(video_pkg_server.c.o)
+                              (vpkg_server_info)
+../../../../cpu/wl82/liba/video_rec_server.a(avi_pkg_if.c.o)
+                              (avi_pkg_ops)
+../../../../cpu/wl82/liba/video_rec_server.a(avi_pkg.c.o)
+                              avi_pkg_if.c.o (symbol from plugin) (avi_pkg_ctr_start)
+../../../../cpu/wl82/liba/video_rec_server.a(avi_pkg_dev.c.o)
+                              avi_pkg_if.c.o (symbol from plugin) (avi_pkg_fs_init)
+../../../../cpu/wl82/liba/video_rec_server.a(avi_pkg_head.c.o)
+                              avi_pkg.c.o (symbol from plugin) (avihead_get_ptr)
+../../../../cpu/wl82/liba/video_rec_server.a(avi_pkg_idx.c.o)
+                              avi_pkg.c.o (symbol from plugin) (avi_pkg_idx_skip_frame)
+../../../../cpu/wl82/liba/video_rec_server.a(version.z.o)
+                              (lib_video_rec_version)
+../../../../cpu/wl82/liba/wl_rf_common.a(wf_deep_sleep.c.o)
+                              power_hw.c.o (symbol from plugin) (wf_set_phcom_cnt)
+../../../../cpu/wl82/liba/wl_rf_common.a(wl_sdio.c.o)
+                              objs/apps/common/net/wifi_conf.c.o (symbol from plugin) (wifi_rx_statistics_cont)
+../../../../cpu/wl82/liba/wl_rf_common.a(wl_hw_init.c.o)
+                              wl_sdio.c.o (symbol from plugin) (wfhw_iqr_init)
+../../../../cpu/wl82/liba/wl_rf_common.a(wl_usb_to_sdio.c.o)
+                              wl_sdio.c.o (symbol from plugin) (sdio_recv_int_hdl)
+../../../../cpu/wl82/liba/wl_rf_common.a(wl_sdio_host.c.o)
+                              wl_sdio.c.o (symbol from plugin) (sdio_cap_irq)
+../../../../cpu/wl82/liba/wl_rf_common.a(wf_phy_mac_lib.c.o)
+                              wl_hw_init.c.o (symbol from plugin) (bbp_set)
+../../../../cpu/wl82/liba/wl_rf_common.a(wf_phy_mac_init.c.o)
+                              wl_hw_init.c.o (symbol from plugin) (wf_sifs_reset)
+../../../../cpu/wl82/liba/wl_rf_common.a(wf_cfr_init.c.o)
+                              wl_hw_init.c.o (symbol from plugin) (rapp_init)
+../../../../cpu/wl82/liba/wl_rf_common.a(wf_rf_init.c.o)
+                              wl_hw_init.c.o (symbol from plugin) (wf_rf_init)
+../../../../cpu/wl82/liba/wl_rf_common.a(wf_rf_cal.c.o)
+                              wf_rf_init.c.o (symbol from plugin) (set_pll_rn_en)
+../../../../cpu/wl82/liba/wl_rf_common.a(wf_soft_adj.c.o)
+                              wf_phy_mac_init.c.o (symbol from plugin) (dig_agc_tale_set)
+../../../../cpu/wl82/liba/wl_rf_common.a(wf_pa_dpd.c.o)
+                              wf_rf_init.c.o (symbol from plugin) (pa_config_tune)
+../../../../cpu/wl82/liba/wl_rf_common.a(version.z.o)
+                              (lib_wl82_rf_version)
+../../../../cpu/wl82/liba/wl_rf_common.a(wl_rfd_init.c.o)
+                              wl_hw_init.c.o (symbol from plugin) (wl_anl_actl_init)
+../../../../cpu/wl82/liba/audio_server.a(audio_server.c.o)
+                              (audio_server_info)
+../../../../cpu/wl82/liba/audio_server.a(pcm_decoder.c.o)
+                              (pcm_decoder_ops)
+../../../../cpu/wl82/liba/audio_server.a(pcm_encoder.c.o)
+                              (subdev_pcm_enc)
+../../../../cpu/wl82/liba/audio_server.a(mp3_decoder.c.o)
+                              (mp3_decoder)
+../../../../cpu/wl82/liba/audio_server.a(wav_package.c.o)
+                              (pcm_package_ops)
+../../../../cpu/wl82/liba/audio_server.a(audio_dev.c.o)
+                              pcm_encoder.c.o (symbol from plugin) (audio_buf_malloc)
+../../../../cpu/wl82/liba/audio_server.a(audio_ch_data_deal.c.o)
+                              pcm_encoder.c.o (symbol from plugin) (audio_channel_cbuf_data_separate)
+../../../../cpu/wl82/liba/audio_server.a(version.z.o)
+                              (lib_audio_server_version)
+../../../../cpu/wl82/liba/common_lib.a(time.c.o)
+                              rtc.c.o (symbol from plugin) (localtime_r)
+../../../../cpu/wl82/liba/common_lib.a(string.c.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (bytecmp)
+../../../../cpu/wl82/liba/common_lib.a(weak.c.o)
+                              objs/apps/common/net/config_network.c.o (symbol from plugin) (_swap16)
+../../../../cpu/wl82/liba/common_lib.a(Vsprintf.c.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (sscanf)
+../../../../cpu/wl82/liba/common_lib.a(mktime.c.o)
+                              rtc.c.o (symbol from plugin) (mktime)
+../../../../cpu/wl82/liba/common_lib.a(yuv_soft_scalling.c.o)
+                              objs/apps/wifi_camera/yuv2jpeg_thumbnail.c.o (symbol from plugin) (YUV422pToYUV420p)
+../../../../cpu/wl82/liba/common_lib.a(yuv_to_rgb.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/camera_lcd_only_show_demo.c.o (symbol from plugin) (yuv420p_quto_rgb24)
+../../../../cpu/wl82/liba/common_lib.a(character_encoding.c.o)
+                              ff_opr.c.o (symbol from plugin) (utf8_2_unicode)
+../../../../cpu/wl82/liba/common_lib.a(version.z.o)
+                              (lib_common_version)
+../../../../cpu/wl82/liba/common_lib.a(strtod.c.o)
+                              Vsprintf.c.o (symbol from plugin) (strtod)
+../../../../cpu/wl82/liba/lib_mp3_dec.a(mtst_mp3.o)
+                              mp3_decoder.c.o (symbol from plugin) (get_mp3_ops)
+../../../../cpu/wl82/liba/lib_mp3_dec.a(ID3tag_skip.o)
+                              mtst_mp3.o (symbol from plugin) (id3_tag_query)
+../../../../cpu/wl82/liba/lib_mp3_dec.a(mpeg_synth.o)
+                              mtst_mp3.o (symbol from plugin) (mpegaudio_synth_full)
+../../../../cpu/wl82/liba/lib_mp3_dec.a(mpegaudio.o)
+                              mtst_mp3.o (symbol from plugin) (reset_bit_stream)
+../../../../cpu/wl82/liba/lib_mp3_dec.a(layer3.o)
+                              mpegaudio.o (symbol from plugin) (III_sideinfo)
+../../../../cpu/wl82/liba/lib_mp3_dec.a(mpeg_ctab.o)
+                              mpegaudio.o (symbol from plugin) (pre_decode)
+../../../../cpu/wl82/liba/lib_mp3_dec.a(huffman.o)
+                              layer3.o (symbol from plugin) (mad_huff_quad_table)
+../../../../cpu/wl82/liba/lib_mp3_dec.a(layer12.o)
+                              mpeg_ctab.o (symbol from plugin) (mad_layer_I)
+../../../../cpu/wl82/liba/media_app.a(audio_drc.c.o)
+                              audio_server.c.o (symbol from plugin) (audio_drc_set_samplerate)
+../../../../cpu/wl82/liba/media_app.a(audio_eq.c.o)
+                              audio_server.c.o (symbol from plugin) (audio_eq_set_info)
+../../../../cpu/wl82/liba/media_app.a(sw_drc.c.o)
+                              audio_drc.c.o (symbol from plugin) (audio_sw_drc_close)
+../../../../cpu/wl82/liba/media_app.a(audio_hw_crossover.c.o)
+                              sw_drc.c.o (symbol from plugin) (audio_hw_crossover_open)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(wifi_connect.c.o)
+                              objs/apps/wifi_camera/wifi/wifi_app_task.c.o (symbol from plugin) (wifi_set_event_callback)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(net_device.c.o)
+                              objs/apps/wifi_camera/wifi/wifi_app_task.c.o (symbol from plugin) (wifi_get_upload_rate)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(netlink_socket.c.o)
+                              net_device.c.o (symbol from plugin) (l2_packet_receive_or_netlink_receive_sem_is_init)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(skbuff.c.o)
+                              net_device.c.o (symbol from plugin) (alloc_skb)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(spinlock.c.o)
+                              skbuff.c.o (symbol from plugin) (raw_local_irq_save)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(tasklet.c.o)
+                              netlink_socket.c.o (symbol from plugin) (init_timer)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(todo.c.o)
+                              skbuff.c.o (symbol from plugin) (WARN_ON)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(wireless_main.c.o)
+                              wifi_connect.c.o (symbol from plugin) (wifi_module_init)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(simple_config.c.o)
+                              net_device.c.o (symbol from plugin) (monitor_rx)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rtmp_init.c.o)
+                              wireless_main.c.o (symbol from plugin) (wl_set_OpMode)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rtmp_timer.c.o)
+                              rtmp_init.c.o (symbol from plugin) (rtmp_timer_Bss2040CoexistTimeOut)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(mlme.c.o)
+                              rtmp_timer.c.o (symbol from plugin) (MlmePeriodicExec)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ba_action.c.o)
+                              rtmp_init.c.o (symbol from plugin) (BAOriSessionTearDown)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rtusb_io.c.o)
+                              wl_usb_to_sdio.c.o (symbol from plugin) (RTUSBReadMACRegister)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_cmd.c.o)
+                              rtusb_io.c.o (symbol from plugin) (RTThreadDequeueCmd)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_wpa.c.o)
+                              mlme.c.o (symbol from plugin) (WpaStateMachineInit)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_cfg.c.o)
+                              mlme.c.o (symbol from plugin) (GetPhyMode)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_sanity.c.o)
+                              ba_action.c.o (symbol from plugin) (PeerAddBAReqActionSanity)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_aes.c.o)
+                              cmm_wpa.c.o (symbol from plugin) (RTMPConstructCCMPHdr)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_mac_usb.c.o)
+                              rtmp_timer.c.o (symbol from plugin) (BeaconUpdateExec)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_asic.c.o)
+                              rtusb_io.c.o (symbol from plugin) (AsicUpdateProtect)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_wep.c.o)
+                              cmm_wpa.c.o (symbol from plugin) (RTMPConstructWEPIVHdr)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_data.c.o)
+                              ba_action.c.o (symbol from plugin) (MiniportMMRequest)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_info.c.o)
+                              rtmp_init.c.o (symbol from plugin) (Set_WirelessMode_Proc)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_tkip.c.o)
+                              cmm_wpa.c.o (symbol from plugin) (RTMPSoftDecryptTKIP)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(action.c.o)
+                              mlme.c.o (symbol from plugin) (ActionStateMachineInit)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rt_profile.c.o)
+                              rtmp_init.c.o (symbol from plugin) (RTMPFreeAdapter)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rt_main_dev.c.o)
+                              net_device.c.o (symbol from plugin) (MainVirtualIF_close)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(usb_main_dev.c.o)
+                              wl_usb_to_sdio.c.o (symbol from plugin) (rtusb_probe)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_ioctl.c.o)
+                              rt_main_dev.c.o (symbol from plugin) (rt28xx_ap_ioctl)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(wf_mem_core.c.o)
+                              usb_main_dev.c.o (symbol from plugin) (wf_mem_init)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(wf_mem.c.o)
+                              wf_mem_core.c.o (symbol from plugin) (wf_malloc)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(tlsf.c.o)
+                              wf_mem_core.c.o (symbol from plugin) (tlsf_check)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(version.z.o)
+                              (lib_wifi_version)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(wl_mp_test.c.o)
+                              simple_config.c.o (symbol from plugin) (wl_scan)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(jl_todo.c.o)
+                              cmm_cfg.c.o (symbol from plugin) (isxdigit)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ioctl.c.o)
+                              wl_mp_test.c.o (symbol from plugin) (ioctl)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(os_priv.c.o)
+                              tasklet.c.o (symbol from plugin) (kthread_set_stop)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(wext-core.c.o)
+                              ioctl.c.o (symbol from plugin) (wext_handle_ioctl)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(wext-priv.c.o)
+                              wext-core.c.o (symbol from plugin) (iw_handler_get_private)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(air_kiss.c.o)
+                              simple_config.c.o (symbol from plugin) (wifi_airkiss_calcrc_bytes)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rt_os_util.c.o)
+                              cmm_cfg.c.o (symbol from plugin) (RtmpDrvMaxRateGet)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rt_linux.c.o)
+                              rtmp_init.c.o (symbol from plugin) (RtmpUtilInit)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rt30xx.c.o)
+                              mlme.c.o (symbol from plugin) (RT30xxHaltAction)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rtmp_chip.c.o)
+                              rtmp_init.c.o (symbol from plugin) (RtmpChipOpsHook)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_auth.c.o)
+                              mlme.c.o (symbol from plugin) (APAuthStateMachineInit)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_connect.c.o)
+                              cmm_mac_usb.c.o (symbol from plugin) (BeaconTransmitRequired)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_sync.c.o)
+                              mlme.c.o (symbol from plugin) (APSyncStateMachineInit)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_sanity.c.o)
+                              ap_auth.c.o (symbol from plugin) (PeerDeauthReqSanity)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_mlme.c.o)
+                              rtmp_timer.c.o (symbol from plugin) (Bss2040CoexistTimeOut)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_wpa.c.o)
+                              rtusb_io.c.o (symbol from plugin) (HandleCounterMeasure)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_assoc.c.o)
+                              mlme.c.o (symbol from plugin) (APAssocStateMachineInit)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap.c.o)
+                              rtusb_io.c.o (symbol from plugin) (APStartUp)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_data.c.o)
+                              rt_profile.c.o (symbol from plugin) (APSendPackets)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(ap_autoChSel.c.o)
+                              ap_sync.c.o (symbol from plugin) (AutoChBssSearchWithSSID)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(dfs.c.o)
+                              ap_autoChSel.c.o (symbol from plugin) (RadarChannelCheck)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(spectrum.c.o)
+                              cmm_info.c.o (symbol from plugin) (NotifyChSwAnnToPeerAPs)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rtusb_bulk.c.o)
+                              rtusb_io.c.o (symbol from plugin) (RTUSBInitHTTxDesc)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rtusb_data.c.o)
+                              cmm_data.c.o (symbol from plugin) (RTUSBFreeDescriptorRequest)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rt_channel.c.o)
+                              rtusb_io.c.o (symbol from plugin) (N_ChannelCheck)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rtmp_init_inf.c.o)
+                              rt_main_dev.c.o (symbol from plugin) (rt28xx_init)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(crypt_arc4.c.o)
+                              cmm_wep.c.o (symbol from plugin) (ARC4_INIT)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(crypt_aes.c.o)
+                              cmm_aes.c.o (symbol from plugin) (AES_CCM_Encrypt)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(crypt_hmac.c.o)
+                              cmm_wpa.c.o (symbol from plugin) (RT_HMAC_SHA1)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_sync.c.o)
+                              cmm_info.c.o (symbol from plugin) (BuildChannelList)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_profile.c.o)
+                              cmm_info.c.o (symbol from plugin) (rstrtok)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(cmm_data_usb.c.o)
+                              ap_data.c.o (symbol from plugin) (RtmpUSB_WriteFragTxResource)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(p2p_cfg.c.o)
+                              cmm_profile.c.o (symbol from plugin) (ApCfg_Set_MaxStaNum_Proc)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rt_usb.c.o)
+                              rtmp_init_inf.c.o (symbol from plugin) (RtmpMgmtTaskInit)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(wait.c.o)
+                              rt_linux.c.o (symbol from plugin) (init_waitqueue_head)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(rt_usb_util.c.o)
+                              rtmp_init_inf.c.o (symbol from plugin) (RtmpOsUsbEmptyUrbCheck)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(crypt_md5.c.o)
+                              crypt_hmac.c.o (symbol from plugin) (RT_MD5_Init)
+../../../../cpu/wl82/liba/wl_wifi_ap.a(crypt_sha2.c.o)
+                              crypt_hmac.c.o (symbol from plugin) (RT_SHA1_Init)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(sockets.c.o)
+                              objs/apps/common/net/config_network.c.o (symbol from plugin) (lwip_bind)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(memp.c.o)
+                              objs/apps/common/net/wifi_conf.c.o (symbol from plugin) (memp_get_pbuf_pool_free_cnt)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(tcp.c.o)
+                              sockets.c.o (symbol from plugin) (tcp_close)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(dns.c.o)
+                              sockets.c.o (symbol from plugin) (dns_gethostbyname_addrtype)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(timeouts.c.o)
+                              tcp.c.o (symbol from plugin) (tcp_timer_needed)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ip.c.o)
+                              dns.c.o (symbol from plugin) (ipaddr_aton)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(raw.c.o)
+                              sockets.c.o (symbol from plugin) (raw_bind)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(tcp_in.c.o)
+                              tcp.c.o (symbol from plugin) (tcp_trigger_input_pcb_close)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(pbuf.c.o)
+                              sockets.c.o (symbol from plugin) (pbuf_alloc)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(netif.c.o)
+                              sockets.c.o (symbol from plugin) (netif_find)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(def.c.o)
+                              sockets.c.o (symbol from plugin) (lwip_htons)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(udp.c.o)
+                              sockets.c.o (symbol from plugin) (udp_send)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(tcp_out.c.o)
+                              sockets.c.o (symbol from plugin) (tcp_write)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ip4_frag.c.o)
+                              timeouts.c.o (symbol from plugin) (ip_reass_tmr)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(dhcp.c.o)
+                              timeouts.c.o (symbol from plugin) (dhcp_coarse_tmr)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(etharp.c.o)
+                              timeouts.c.o (symbol from plugin) (etharp_tmr)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ip4_addr.c.o)
+                              raw.c.o (symbol from plugin) (ip4_addr_isbroadcast_u32)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(igmp.c.o)
+                              netif.c.o (symbol from plugin) (igmp_start)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ip4.c.o)
+                              tcp.c.o (symbol from plugin) (ip4_route)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(icmp.c.o)
+                              ip4.c.o (symbol from plugin) (icmp_input)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ip6_frag.c.o)
+                              timeouts.c.o (symbol from plugin) (ip6_reass_tmr)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(dhcp6.c.o)
+                              timeouts.c.o (symbol from plugin) (dhcp6_tmr)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ip6_addr.c.o)
+                              sockets.c.o (symbol from plugin) (ip6addr_aton)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ip6.c.o)
+                              tcp.c.o (symbol from plugin) (ip6_route)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(nd6.c.o)
+                              timeouts.c.o (symbol from plugin) (nd6_tmr)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(mld6.c.o)
+                              netif.c.o (symbol from plugin) (mld6_stop)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(icmp6.c.o)
+                              ip6.c.o (symbol from plugin) (icmp6_input)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ethernet.c.o)
+                              netif.c.o (symbol from plugin) (ethernet_input)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(sys_arch.c.o)
+                              sockets.c.o (symbol from plugin) (sys_sem_signal)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(LwIP.c.o)
+                              dns.c.o (symbol from plugin) (dns_set_server)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ext_wireless_ethernetif.c.o)
+                              LwIP.c.o (symbol from plugin) (ext_wireless_ethernetif_init)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(wifi_raw_ethernetif.c.o)
+                              LwIP.c.o (symbol from plugin) (wireless_raw_ethernetif_init)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(cdp_server.c.o)
+                              objs/apps/wifi_camera/wifi/wifi_app_task.c.o (symbol from plugin) (cdp_keep_alive_find_dhwaddr_disconnect)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ctp_server.c.o)
+                              objs/apps/wifi_camera/wifi/ctp_cmd.c.o (symbol from plugin) (ctp_srv_free_cli)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(dhcp_srv.c.o)
+                              wifi_connect.c.o (symbol from plugin) (dhcps_init)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(mssdp.c.o)
+                              objs/apps/wifi_camera/wifi/network_mssdp.c.o (symbol from plugin) (mssdp_init)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ntp.c.o)
+                              LwIP.c.o (symbol from plugin) (ntp_client_init)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(sock_api.c.o)
+                              objs/apps/wifi_camera/wifi/stream/video_rt_tcp.c.o (symbol from plugin) (sock_set_quit)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(version.z.o)
+                              (lib_lwip_2_2_0_version)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(netdb.c.o)
+                              ntp.c.o (symbol from plugin) (lwip_gethostbyname)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(tcpip.c.o)
+                              netif.c.o (symbol from plugin) (tcpip_input)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(err.c.o)
+                              sockets.c.o (symbol from plugin) (err_to_errno)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(stats.c.o)
+                              memp.c.o (symbol from plugin) (lwip_stats)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(mem.c.o)
+                              pbuf.c.o (symbol from plugin) (mem_trim)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(inet_chksum.c.o)
+                              raw.c.o (symbol from plugin) (ip6_chksum_pseudo)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(init.c.o)
+                              tcpip.c.o (symbol from plugin) (lwip_init)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(ethip6.c.o)
+                              ext_wireless_ethernetif.c.o (symbol from plugin) (ethip6_output)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(bt_ethernetif.c.o)
+                              LwIP.c.o (symbol from plugin) (bt_ethernetif_init)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(wireless_ethernetif.c.o)
+                              LwIP.c.o (symbol from plugin) (wireless_ethernetif_init)
+../../../../cpu/wl82/liba/lwip_2_2_0.a(lte_ethernetif.c.o)
+                              LwIP.c.o (symbol from plugin) (lte_module_get_mac_addr)
+../../../../cpu/wl82/liba/stream_media_server.a(version.z.o)
+                              (lib_media_server_version)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(aes.c.o)
+                              air_kiss.c.o (symbol from plugin) (mbedtls_aes_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(platform_util.c.o)
+                              aes.c.o (symbol from plugin) (mbedtls_platform_zeroize)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(aes_alt.c.o)
+                              aes.c.o (symbol from plugin) (mbedtls_internal_aes_encrypt)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(version.z.o)
+                              (lib_mbedtls_3_4_0_version)
+../../../../cpu/wl82/liba/iperf.a(version.z.o)
+                              (lib_iperf_version)
+../../../../cpu/wl82/liba/hsm.a(hsm.c.o)
+                              wifi_connect.c.o (symbol from plugin) (HSM_STATE_Create)
+../../../../cpu/wl82/liba/hsm.a(version.z.o)
+                              (lib_hsm_version)
+../../../../cpu/wl82/liba/http_cli.a(http_cli.c.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (httpcli_get)
+../../../../cpu/wl82/liba/http_cli.a(version.z.o)
+                              (lib_httpcli_version)
+../../../../cpu/wl82/liba/https_cli.a(https_cli.c.o)
+                              http_cli.c.o (symbol from plugin) (net_sock_ops_https)
+../../../../cpu/wl82/liba/http_server.a(http_server.c.o)
+                              objs/apps/wifi_camera/wifi/wifi_app_task.c.o (symbol from plugin) (http_get_server_init)
+../../../../cpu/wl82/liba/http_server.a(http_vfs.c.o)
+                              objs/apps/wifi_camera/wifi/wifi_app_task.c.o (symbol from plugin) (http_virfile_reg)
+../../../../cpu/wl82/liba/http_server.a(http_functions.c.o)
+                              http_server.c.o (symbol from plugin) (acceptPetition)
+../../../../cpu/wl82/liba/http_server.a(version.z.o)
+                              (lib_http_server_version)
+../../../../cpu/wl82/liba/http_server.a(http_headers.c.o)
+                              http_functions.c.o (symbol from plugin) (unexpected_end_tran)
+../../../../cpu/wl82/liba/json.a(json_tokener.c.o)
+                              objs/apps/common/net/assign_macaddr.c.o (symbol from plugin) (json_tokener_parse)
+../../../../cpu/wl82/liba/json.a(json_util.c.o)
+                              json_tokener.c.o (symbol from plugin) (json_parse_double)
+../../../../cpu/wl82/liba/json.a(json_object.c.o)
+                              json_tokener.c.o (symbol from plugin) (json_object_get)
+../../../../cpu/wl82/liba/json.a(arraylist.c.o)
+                              json_object.c.o (symbol from plugin) (array_list_new)
+../../../../cpu/wl82/liba/json.a(printbuf.c.o)
+                              json_tokener.c.o (symbol from plugin) (printbuf_new)
+../../../../cpu/wl82/liba/json.a(linkhash.c.o)
+                              json_object.c.o (symbol from plugin) (lh_kchar_table_new)
+../../../../cpu/wl82/liba/json.a(debug.c.o)
+                              json_tokener.c.o (symbol from plugin) (mc_debug)
+../../../../cpu/wl82/liba/json.a(version.z.o)
+                              (lib_json_c_version)
+../../../../cpu/wl82/liba/json.a(random_seed.c.o)
+                              linkhash.c.o (symbol from plugin) (json_c_get_random_seed)
+../../../../cpu/wl82/liba/ftpserver_new.a(ftpd.c.o)
+                              objs/apps/wifi_camera/wifi/wifi_app_task.c.o (symbol from plugin) (ftpd_server_init)
+../../../../cpu/wl82/liba/ftpserver_new.a(vfs.c.o)
+                              ftpd.c.o (symbol from plugin) (vfs_read)
+../../../../cpu/wl82/liba/ftpserver_new.a(version.z.o)
+                              (lib_ftpserver_version)
+../../../../cpu/wl82/liba/net_server.a(ctp_server.c.o)
+                              objs/apps/wifi_camera/wifi/ctp_cmd.c.o (symbol from plugin) (get_ctp_server_hander)
+../../../../cpu/wl82/liba/net_server.a(net_pkg_if.c.o)
+                              (net_jpeg_pkg_ops)
+../../../../cpu/wl82/liba/net_server.a(stream_core.c.o)
+                              objs/apps/wifi_camera/wifi/stream_protocol.c.o (symbol from plugin) (stream_open)
+../../../../cpu/wl82/liba/net_server.a(jpeg_pkg.c.o)
+                              (strm_pkg_ops)
+../../../../cpu/wl82/liba/net_server.a(version.z.o)
+                              (lib_net_server_version)
+../../../../cpu/wl82/liba/net_server.a(net_avirt_pkg.c.o)
+                              net_pkg_if.c.o (symbol from plugin) (net_jpeg_pkg_ctr_open)
+../../../../cpu/wl82/liba/system.a(dev_lbuf.c.o)
+                              videobuf.c.o (symbol from plugin) (dlbuf_init)
+../../../../cpu/wl82/liba/event.a(net_event.c.o)
+                              ntp.c.o (symbol from plugin) (net_event_notify)
+../../../../cpu/wl82/liba/cpu.a(wlc.c.o)
+                              wl_usb_to_sdio.c.o (symbol from plugin) (wlc_main)
+../../../../cpu/wl82/liba/cpu.a(aes_hw.c.o)
+                              aes_alt.c.o (symbol from plugin) (jl_aes_encrypt_hw)
+../../../../cpu/wl82/liba/cpu.a(eq.c.o)
+                              audio_eq.c.o (symbol from plugin) (eq_get_AllpassCoeff)
+../../../../cpu/wl82/liba/cpu.a(sbc.c.o)
+                              audio_server.c.o (symbol from plugin) (hw_sbc_init)
+../../../../cpu/wl82/liba/cpu.a(src.c.o)
+                              audio_server.c.o (symbol from plugin) (src_resample)
+../../../../cpu/wl82/liba/cpu.a(subdevice_dac.c.o)
+                              audio_server.c.o (symbol from plugin) (sub_audio_dev_init)
+../../../../cpu/wl82/liba/cpu.a(eq_design.c.o)
+                              eq.c.o (symbol from plugin) (eq_db2mag)
+../../../../cpu/wl82/liba/cpu.a(math_fast_funtion.c.o)
+                              eq_design.c.o (symbol from plugin) (ln_float)
+../../../../cpu/wl82/liba/cpu.a(adc.c.o)
+                              subdevice_dac.c.o (symbol from plugin) (adc_multiplex_open)
+../../../../cpu/wl82/liba/cpu.a(iis.c.o)
+                              subdevice_dac.c.o (symbol from plugin) (iis_channel_on)
+../../../../cpu/wl82/liba/cpu.a(plnk.c.o)
+                              subdevice_dac.c.o (symbol from plugin) (plnk_open)
+../../../../cpu/wl82/liba/cpu.a(spdif.c.o)
+                              subdevice_dac.c.o (symbol from plugin) (spdif_set_data_handler)
+../../../../cpu/wl82/liba/common_lib.a(rand.c.o)
+                              tcp.c.o (symbol from plugin) (random32)
+../../../../cpu/wl82/liba/common_lib.a(vfprintf.c.o)
+                              debug.c.o (symbol from plugin) (vfprintf)
+../../../../cpu/wl82/liba/common_lib.a(asprintf.c.o)
+                              cdp_server.c.o (symbol from plugin) (asprintf)
+../../../../cpu/wl82/liba/common_lib.a(assert.c.o)
+                              tlsf.c.o (symbol from plugin) (__assert_func)
+../../../../cpu/wl82/liba/stream_media_server.a(g711.c.o)
+                              jpeg_pkg.c.o (symbol from plugin) (pcm_to_g711a)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(pkparse.c.o)
+                              https_cli.c.o (symbol from plugin) (mbedtls_pk_parse_key)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ctr_drbg.c.o)
+                              https_cli.c.o (symbol from plugin) (mbedtls_ctr_drbg_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(net_sockets.c.o)
+                              https_cli.c.o (symbol from plugin) (mbedtls_net_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(bignum.c.o)
+                              pkparse.c.o (symbol from plugin) (mbedtls_mpi_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ssl_tls.c.o)
+                              https_cli.c.o (symbol from plugin) (mbedtls_ssl_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(entropy.c.o)
+                              https_cli.c.o (symbol from plugin) (mbedtls_entropy_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(pkcs12.c.o)
+                              pkparse.c.o (symbol from plugin) (mbedtls_pkcs12_pbe)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(pkcs5.c.o)
+                              pkparse.c.o (symbol from plugin) (mbedtls_pkcs5_pbes2)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(pk.c.o)
+                              https_cli.c.o (symbol from plugin) (mbedtls_pk_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(oid.c.o)
+                              pkparse.c.o (symbol from plugin) (mbedtls_oid_get_pk_alg)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(x509_crt.c.o)
+                              ssl_tls.c.o (symbol from plugin) (mbedtls_x509_crt_parse_der_nocopy)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ecp.c.o)
+                              pkparse.c.o (symbol from plugin) (mbedtls_ecp_grp_id_list)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(x509.c.o)
+                              x509_crt.c.o (symbol from plugin) (mbedtls_x509_get_serial)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ssl_msg.c.o)
+                              ssl_tls.c.o (symbol from plugin) (mbedtls_ssl_set_timer)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(entropy_poll.c.o)
+                              entropy.c.o (symbol from plugin) (mbedtls_platform_entropy_poll)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(cipher.c.o)
+                              ssl_tls.c.o (symbol from plugin) (mbedtls_cipher_info_from_type)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(certs.c.o)
+                              https_cli.c.o (symbol from plugin) (mbedtls_test_cas_pem)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(psa_util.c.o)
+                              pk.c.o (symbol from plugin) (psa_status_to_mbedtls)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(nist_kw.c.o)
+                              cipher.c.o (symbol from plugin) (mbedtls_nist_kw_wrap)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(rsa.c.o)
+                              pkparse.c.o (symbol from plugin) (mbedtls_rsa_import)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(md.c.o)
+                              ssl_tls.c.o (symbol from plugin) (mbedtls_md_info_from_type)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(dhm.c.o)
+                              ssl_tls.c.o (symbol from plugin) (mbedtls_dhm_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ecp_curves.c.o)
+                              pkparse.c.o (symbol from plugin) (mbedtls_ecp_group_load)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(asn1parse.c.o)
+                              x509.c.o (symbol from plugin) (mbedtls_asn1_get_len)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(pem.c.o)
+                              pkparse.c.o (symbol from plugin) (mbedtls_pem_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(chacha20.c.o)
+                              cipher.c.o (symbol from plugin) (mbedtls_chacha20_starts)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ecdh.c.o)
+                              ssl_tls.c.o (symbol from plugin) (mbedtls_ecdh_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ssl_client.c.o)
+                              ssl_tls.c.o (symbol from plugin) (mbedtls_ssl_write_client_hello)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(sha256.c.o)
+                              md.c.o (symbol from plugin) (mbedtls_sha256_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ssl_ciphersuites.c.o)
+                              ssl_tls.c.o (symbol from plugin) (mbedtls_ssl_list_ciphersuites)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(sha512.c.o)
+                              entropy.c.o (symbol from plugin) (mbedtls_sha512_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(base64.c.o)
+                              pem.c.o (symbol from plugin) (mbedtls_base64_encode)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ssl_tls12_client.c.o)
+                              ssl_client.c.o (symbol from plugin) (mbedtls_ssl_tls12_write_client_hello_exts)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(cipher_wrap.c.o)
+                              cipher.c.o (symbol from plugin) (mbedtls_cipher_definitions)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(psa_crypto.c.o)
+                              pk.c.o (symbol from plugin) (psa_sign_hash)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(hash_info.c.o)
+                              pkcs12.c.o (symbol from plugin) (mbedtls_hash_info_get_size)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(bignum_core.c.o)
+                              bignum.c.o (symbol from plugin) (mbedtls_mpi_core_bitlen)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(constant_time.c.o)
+                              ssl_tls.c.o (symbol from plugin) (mbedtls_ct_memcmp)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(sha1.c.o)
+                              md.c.o (symbol from plugin) (mbedtls_sha1_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(des.c.o)
+                              pem.c.o (symbol from plugin) (mbedtls_des_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(pk_wrap.c.o)
+                              pk.c.o (symbol from plugin) (mbedtls_pk_psa_rsa_sign_ext)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ccm.c.o)
+                              cipher_wrap.c.o (symbol from plugin) (mbedtls_ccm_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(gcm.c.o)
+                              cipher_wrap.c.o (symbol from plugin) (mbedtls_gcm_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(psa_crypto_storage.c.o)
+                              psa_crypto.c.o (symbol from plugin) (psa_destroy_persistent_key)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(chachapoly.c.o)
+                              cipher_wrap.c.o (symbol from plugin) (mbedtls_chachapoly_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(rsa_alt_helpers.c.o)
+                              rsa.c.o (symbol from plugin) (mbedtls_rsa_deduce_primes)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(sha1_alt.c.o)
+                              sha1.c.o (symbol from plugin) (mbedtls_internal_sha1_process)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(sha256_alt.c.o)
+                              sha256.c.o (symbol from plugin) (mbedtls_internal_sha256_process)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(everest.c.o)
+                              ecdh.c.o (symbol from plugin) (mbedtls_everest_setup)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(x25519.c.o)
+                              everest.c.o (symbol from plugin) (mbedtls_x25519_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(psa_crypto_client.c.o)
+                              psa_crypto.c.o (symbol from plugin) (psa_reset_key_attributes)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(md5.c.o)
+                              md.c.o (symbol from plugin) (mbedtls_md5_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ripemd160.c.o)
+                              md.c.o (symbol from plugin) (mbedtls_ripemd160_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(ecdsa.c.o)
+                              pk_wrap.c.o (symbol from plugin) (mbedtls_ecdsa_write_signature)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(pkwrite.c.o)
+                              pk_wrap.c.o (symbol from plugin) (mbedtls_pk_write_key_der)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(psa_crypto_slot_management.c.o)
+                              psa_crypto.c.o (symbol from plugin) (psa_is_valid_key_id)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(psa_crypto_rsa.c.o)
+                              psa_crypto.c.o (symbol from plugin) (mbedtls_psa_rsa_load_representation)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(psa_crypto_ecp.c.o)
+                              psa_crypto.c.o (symbol from plugin) (mbedtls_psa_ecp_import_key)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(asn1write.c.o)
+                              ecdsa.c.o (symbol from plugin) (mbedtls_asn1_write_len)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(poly1305.c.o)
+                              chachapoly.c.o (symbol from plugin) (mbedtls_poly1305_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(hmac_drbg.c.o)
+                              ecdsa.c.o (symbol from plugin) (mbedtls_hmac_drbg_init)
+../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(Hacl_Curve25519_joined.c.o)
+                              x25519.c.o (symbol from plugin) (Hacl_Curve25519_crypto_scalarmult)
+../../../../cpu/wl82/liba/system.a(mem_heap_ram.c.o)
+                              eq.c.o (symbol from plugin) (ram_free)
+../../../../cpu/wl82/liba/cpu.a(sha_hw.c.o)
+                              sha1_alt.c.o (symbol from plugin) (jl_sha1_process)
+../../../../cpu/wl82/liba/video_dec_server.a(video_decode_server.c.o)
+                              (video_dec_server_info)
+../../../../cpu/wl82/liba/video_dec_server.a(video_unpkg_server.c.o)
+                              (vunpkg_server_info)
+../../../../cpu/wl82/liba/video_dec_server.a(avi_unpkg_if.c.o)
+                              video_unpkg_server.c.o (symbol from plugin) (get_avi_unpkg_ops)
+../../../../cpu/wl82/liba/video_dec_server.a(version.z.o)
+                              (lib_video_dec_version)
+../../../../cpu/wl82/liba/video_dec_server.a(avi_unpkg.c.o)
+                              avi_unpkg_if.c.o (symbol from plugin) (avi_unpkg_ctrl_start)
+../../../../cpu/wl82/liba/video_dec_server.a(avi_unpkg_aud.c.o)
+                              avi_unpkg.c.o (symbol from plugin) (avi_unpkg_search_aframe)
+../../../../cpu/wl82/liba/video_dec_server.a(avi_unpkg_dev.c.o)
+                              avi_unpkg.c.o (symbol from plugin) (avi_unpkg_fs_init)
+../../../../cpu/wl82/liba/video_dec_server.a(avi_unpkg_head.c.o)
+                              avi_unpkg.c.o (symbol from plugin) (avi_unpkg_head)
+../../../../cpu/wl82/liba/video_dec_server.a(avi_uppkg_vid.c.o)
+                              avi_unpkg.c.o (symbol from plugin) (avi_unpkg_jump_vframe)
+../../../../cpu/wl82/liba/ui.a(ui_core_api.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o (symbol from plugin) (ui_get_child_by_id)
+../../../../cpu/wl82/liba/ui.a(ui_core.c.o)
+                              ui_core_api.c.o (symbol from plugin) (ui_core_set_default_handler)
+../../../../cpu/wl82/liba/ui.a(ui_battery.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o (symbol from plugin) (ui_battery_level_change)
+../../../../cpu/wl82/liba/ui.a(ui_button.c.o)
+                              ui_core.c.o (symbol from plugin) (ui_button_enable)
+../../../../cpu/wl82/liba/ui.a(ui_grid.c.o)
+                              ui_core.c.o (symbol from plugin) (ui_grid_enable)
+../../../../cpu/wl82/liba/ui.a(ui_pic.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o (symbol from plugin) (ui_pic_show_image_by_id)
+../../../../cpu/wl82/liba/ui.a(ui_text.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o (symbol from plugin) (ui_text_show_index_by_id)
+../../../../cpu/wl82/liba/ui.a(ui_time.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o (symbol from plugin) (ui_time_update_by_id)
+../../../../cpu/wl82/liba/ui.a(ui_number.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o (symbol from plugin) (ui_number_update_by_id)
+../../../../cpu/wl82/liba/ui.a(ui_slider.c.o)
+                              ui_core.c.o (symbol from plugin) (ui_slider_enable)
+../../../../cpu/wl82/liba/ui.a(ui_slider_vert.c.o)
+                              ui_core.c.o (symbol from plugin) (ui_vslider_enable)
+../../../../cpu/wl82/liba/ui.a(ui_watch.c.o)
+                              ui_core.c.o (symbol from plugin) (ui_watch_enable)
+../../../../cpu/wl82/liba/ui.a(ui_progress.c.o)
+                              ui_core.c.o (symbol from plugin) (ui_progress_enable)
+../../../../cpu/wl82/liba/ui.a(ui_progress_multi.c.o)
+                              ui_core.c.o (symbol from plugin) (ui_multiprogress_enable)
+../../../../cpu/wl82/liba/ui.a(ui_rotate.c.o)
+                              ui_watch.c.o (symbol from plugin) (rotate_map)
+../../../../cpu/wl82/liba/ui.a(version.z.o)
+                              (lib_ui_version)
+../../../../cpu/wl82/liba/ui.a(window.c.o)
+                              ui_core_api.c.o (symbol from plugin) (window_show)
+../../../../cpu/wl82/liba/ui.a(layer.c.o)
+                              window.c.o (symbol from plugin) (layer_new)
+../../../../cpu/wl82/liba/ui.a(layout.c.o)
+                              ui_grid.c.o (symbol from plugin) (layout_new)
+../../../../cpu/wl82/liba/ui.a(ui_p.c.o)
+                              ui_time.c.o (symbol from plugin) (text_element_init)
+../../../../cpu/wl82/liba/res.a(ascii.c.o)
+                              objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin) (font_ascii_init)
+../../../../cpu/wl82/liba/res.a(resfile.c.o)
+                              objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o (symbol from plugin) (ui_language_set)
+../../../../cpu/wl82/liba/res.a(quicklz.c.o)
+                              resfile.c.o (symbol from plugin) (qlz_decompress)
+../../../../cpu/wl82/liba/res.a(rle.c.o)
+                              objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin) (Rle_Decode)
+../../../../cpu/wl82/liba/res.a(res_norflash.c.o)
+                              resfile.c.o (symbol from plugin) (norflash_hardware_read_watch)
+../../../../cpu/wl82/liba/res.a(mem_var.c.o)
+                              objs/apps/common/ui/lcd/lcd_ui_api.c.o (symbol from plugin) (mem_var_init)
+../../../../cpu/wl82/liba/res.a(version.z.o)
+                              (lib_res_version)
+../../../../cpu/wl82/liba/font.a(font_textout.c.o)
+                              objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin) (font_open)
+../../../../cpu/wl82/liba/font.a(font_Hebrew.c.o)
+                              font_textout.c.o (symbol from plugin) (TextOut_Hebrew)
+../../../../cpu/wl82/liba/font.a(version.z.o)
+                              (lib_font_version)
+../../../../cpu/wl82/liba/font.a(font_ascii.c.o)
+                              font_Hebrew.c.o (symbol from plugin) (GetASCIICharacterData)
+../../../../cpu/wl82/liba/font.a(font_big5.c.o)
+                              font_textout.c.o (symbol from plugin) (InitFont_BIG5)
+../../../../cpu/wl82/liba/font.a(font_gbk.c.o)
+                              font_textout.c.o (symbol from plugin) (InitFont_GBK)
+../../../../cpu/wl82/liba/font.a(font_ksc.c.o)
+                              font_textout.c.o (symbol from plugin) (InitFont_KSC)
+../../../../cpu/wl82/liba/font.a(font_other_language.c.o)
+                              font_textout.c.o (symbol from plugin) (InitFont_OtherLanguage)
+../../../../cpu/wl82/liba/font.a(font_sdfs.c.o)
+                              font_ascii.c.o (symbol from plugin) (font_sd_fopen)
+../../../../cpu/wl82/liba/font.a(font_thai.c.o)
+                              font_other_language.c.o (symbol from plugin) (IsThaiOneWord_W)
+../../../../cpu/wl82/liba/font.a(font_Arabic.c.o)
+                              font_textout.c.o (symbol from plugin) (TextOut_Arabic)
+../../../../cpu/wl82/liba/font.a(font_sjis.c.o)
+                              font_textout.c.o (symbol from plugin) (InitFont_SJIS)
+../../../../cpu/wl82/liba/ui_draw.a(ui_circle.c.o)
+                              objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin) (draw_circle_by_percent)
+../../../../cpu/wl82/liba/ui_draw.a(version.z.o)
+                              (lib_ui_draw_version)
+../../../../include_lib/newlib/pi32v2-lib/libm.a(lib_a-s_fpclassify.o)
+                              json_object.c.o (symbol from plugin) (__fpclassifyd)
+../../../../include_lib/newlib/pi32v2-lib/libm.a(lib_a-s_modf.o)
+                              fcvt.c.o (symbol from plugin) (modf)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-bsearch.o)
+                              arraylist.c.o (symbol from plugin) (bsearch)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-gmtime.o)
+                              platform_util.c.o (symbol from plugin) (gmtime)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-gmtime_r.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-gmtime.o) (gmtime_r)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-islower.o)
+                              cmm_profile.c.o (symbol from plugin) (islower)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-isspace.o)
+                              cmm_profile.c.o (symbol from plugin) (isspace)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memchr.o)
+                              x509.c.o (symbol from plugin) (memchr)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memmem.o)
+                              pcm_decoder.c.o (symbol from plugin) (memmem)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memset.o)
+                              platform_util.c.o (symbol from plugin) (memset)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-qsort.o)
+                              arraylist.c.o (symbol from plugin) (qsort)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-rand.o)
+                              mlme.c.o (symbol from plugin) (rand)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strcat.o)
+                              ff_opr.c.o (symbol from plugin) (strcat)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strncasecmp.o)
+                              json_tokener.c.o (symbol from plugin) (strncasecmp)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strpbrk.o)
+                              cmm_profile.c.o (symbol from plugin) (strpbrk)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strsep.o)
+                              spectrum.c.o (symbol from plugin) (strsep)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strspn.o)
+                              cmm_profile.c.o (symbol from plugin) (strspn)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtoll.o)
+                              json_util.c.o (symbol from plugin) (strtoll)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtoll_r.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtoll.o) (_strtoll_r)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-tolower.o)
+                              todo.c.o (symbol from plugin) (tolower)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-toupper.o)
+                              p2p_cfg.c.o (symbol from plugin) (toupper)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(subdf3.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libm.a(lib_a-s_modf.o) (__subdf3)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(udivdi3.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtoll_r.o) (__udivdi3)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(udivmoddi4.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(udivdi3.o) (__udivmoddi4)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(umoddi3.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtoll_r.o) (__umoddi3)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(adddf3.o)
+                              ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(subdf3.o) (__adddf3)
+../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memcpy.o)
+                              ../../../../cpu/wl82/tools/sdk.elf.o (memcpy)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(comparedf2.o)
+                              ../../../../cpu/wl82/tools/sdk.elf.o (__eqdf2)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(divdf3.o)
+                              ../../../../cpu/wl82/tools/sdk.elf.o (__divdf3)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(divdi3.o)
+                              ../../../../cpu/wl82/tools/sdk.elf.o (__divdi3)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(fixdfsi.o)
+                              ../../../../cpu/wl82/tools/sdk.elf.o (__fixdfsi)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(floatsidf.o)
+                              ../../../../cpu/wl82/tools/sdk.elf.o (__floatsidf)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(floatunsidf.o)
+                              ../../../../cpu/wl82/tools/sdk.elf.o (__floatunsidf)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(muldf3.o)
+                              ../../../../cpu/wl82/tools/sdk.elf.o (__muldf3)
+../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(truncdfsf2.o)
+                              ../../../../cpu/wl82/tools/sdk.elf.o (__truncdfsf2)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 objs/apps/common/audio_music/audio_config.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/audio_music/usb_audio_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/byd20a6/byd20a6.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/byd30a2/byd30a2.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/byd3720/byd3720.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/byd3901/byd3901.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/byd3a03/byd3a03.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc0307_dvp/gc0307.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc0308_dvp/gc0308.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc0309_dvp/gc0309.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc0310_spi/gc0310.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc0312_dvp/gc0312.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc0328_dvp/gc0328.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc0329_dvp/gc0329.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc032a_dvp/gc032a.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc2035_dvp/gc2035.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/gc2145_dvp/gc2145.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/h7375s/h7375s.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/ov7670_dvp/ov7670.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/pr2000k/pr2000k.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/camera/xc7011_dvp/xc7011.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/config/log_config/app_config.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/config/log_config/lib_driver_config.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/config/log_config/lib_system_config.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/config/log_config/lib_update_config.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/config/user_cfg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/debug/debug.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/debug/debug_user.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/iic/iic.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/iic/software_iic.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/jl_math/flfft_core_pi32v2.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/jl_math/jl_fft.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/jl_math/jl_math.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/jl_math/nn_function_vec.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/key/adkey.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/key/iokey.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/key/key_driver.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/net/assign_macaddr.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/net/config_network.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/net/iperf_test.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/net/platform_cfg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/net/testbox/client.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/net/testbox/fsm.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/net/testbox/wbcp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/net/voiceprint_cfg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/net/wifi_conf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/product_test_tool/communication.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/product_test_tool/devices_control.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/product_test_tool/product_main.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/product_test_tool/product_net.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/product_test_tool/product_port.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/rf_fcc_tool/bt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/rf_fcc_tool/rf_fcc_main.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/system/device_mount.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/system/flash_write_protect.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/system/init.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/system/power_manage.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/system/sdram_config_save_flash.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/system/sdram_re_trim.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/system/system_reset_reason.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/system/system_vdd_clock.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/system/version.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/GUI_GIF.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/font/fontinit.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/gif_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd/lcd_ui_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_480x272_8bits.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_data_driver.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_drive.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_hx8357.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_ili9341.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_ili9481.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_ili9488.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_st7735s.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_st7789s.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_st7789v.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/lcd_driver/lcd_tm9486.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/touch_panel/ft6236.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/touch_panel/gt911.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/ui_action_video.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/ui/ui_driver/interface/ui_platform.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/update/fs_update.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/update/http_update.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/update/net_single_backup_update.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/update/net_update.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/update/update.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/cdc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/descriptor.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/hid.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/msd.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/msd_upgrade.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/printer.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/ram_disk_circle.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/ram_disk_update.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/task_pc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/uac.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/uac2.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/uac_stream.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/usb_device.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/user_setup.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/device/uvc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/adb.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/aoa.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/audio.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/hid.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/usb_bulk_transfer.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/usb_ctrl_transfer.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/usb_host.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/usb_host_cdc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/usb_storage.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/usb_video.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/usbnet.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/host/uvc_host.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/usb_config.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/usb_epbuf_manager.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/common/usb/usb_host_config.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/app_database.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/app_main.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/board/wl82/board_develop.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/bt656_camera_get_yuv.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/get_yuv_data.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/jpeg2yuv.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/production_test.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/simple_avi_unpkg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/spi_video.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/ui_camera_demo/camera_demo.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/ui_camera_demo/camera_lcd_only_show_demo.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/ui_camera_demo/key_demo.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/ui_camera_demo/mp3_play.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/ui_camera_demo/qr_code.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/ui_camera_demo/sd_play_jpg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/video_rec.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/ctp_cmd.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/ftpd_vfs_reg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/media_file_list.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/net_video_rec.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/network_mssdp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/packet.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/rt_talk_net.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/rt_talk_voice.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/stream/video_rt_tcp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/stream/video_rt_udp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/stream/video_rt_usr.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/stream_protocol.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/strm_video_rec.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/tx_camera_cWF/tx_camera_cWF.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/user_video_rec.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/user_video_rec2.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/video_playback.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/video_preview.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/wifi/wifi_app_task.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/apps/wifi_camera/yuv2jpeg_thumbnail.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/cpu/wl82/debug.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/cpu/wl82/iic.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/cpu/wl82/key/adc_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/cpu/wl82/key/ctmu.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/cpu/wl82/key/irflt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/cpu/wl82/key/plcnt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/cpu/wl82/key/rdec.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/cpu/wl82/port_waked_up.c.o (symbol from plugin)
+ .text          0x00000000        0x0 objs/cpu/wl82/setup.c.o (symbol from plugin)
+ .text          0x00000000        0x0 app_core.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ASCII_lib.c.o (symbol from plugin)
+ .text          0x00000000        0x0 circular_buf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 hwi.c.o (symbol from plugin)
+ .text          0x00000000        0x0 port.c.o (symbol from plugin)
+ .text          0x00000000        0x0 movable.c.o (symbol from plugin)
+ .text          0x00000000        0x0 tasks.c.o (symbol from plugin)
+ .text          0x00000000        0x0 main.c.o (symbol from plugin)
+ .text          0x00000000        0x0 task_status.c.o (symbol from plugin)
+ .text          0x00000000        0x0 os_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 lbuf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 malloc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 printf-stdarg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 printf-user.c.o (symbol from plugin)
+ .text          0x00000000        0x0 puthex.c.o (symbol from plugin)
+ .text          0x00000000        0x0 log.c.o (symbol from plugin)
+ .text          0x00000000        0x0 server_core.c.o (symbol from plugin)
+ .text          0x00000000        0x0 task.c.o (symbol from plugin)
+ .text          0x00000000        0x0 timer.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wait_completion.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sys_timer_task.c.o (symbol from plugin)
+ .text          0x00000000        0x0 port_overwrite.c.o (symbol from plugin)
+ .text          0x00000000        0x0 list.c.o (symbol from plugin)
+ .text          0x00000000        0x0 queue.c.o (symbol from plugin)
+ .text          0x00000000        0x0 event_groups.c.o (symbol from plugin)
+ .text          0x00000000        0x0 fcvt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 vfs.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sdfile_new.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sdfile_ext.c.o (symbol from plugin)
+ .text          0x00000000        0x0 fat_compact.c.o (symbol from plugin)
+ .text          0x00000000        0x0 UTF8Unicode_conversion.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mbr.c.o (symbol from plugin)
+ .text          0x00000000        0x0 tff.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ffunicode.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ff_opr.c.o (symbol from plugin)
+ .text          0x00000000        0x0 vm.c.o (symbol from plugin)
+ .text          0x00000000        0x0 syscfg_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cfg_bin.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cfg_btif.c.o (symbol from plugin)
+ .text          0x00000000        0x0 event.c.o (symbol from plugin)
+ .text          0x00000000        0x0 key_event.c.o (symbol from plugin)
+ .text          0x00000000        0x0 device_event.c.o (symbol from plugin)
+ .text          0x00000000        0x0 boot.c.o (symbol from plugin)
+ .text          0x00000000        0x0 uart.c.o (symbol from plugin)
+ .text          0x00000000        0x0 delay.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wdt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 crc16.c.o (symbol from plugin)
+ .text          0x00000000        0x0 clock.c.o (symbol from plugin)
+ .text          0x00000000        0x0 encryption.c.o (symbol from plugin)
+ .text          0x00000000        0x0 gpio.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rtc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 usb.c.o (symbol from plugin)
+ .text          0x00000000        0x0 timer.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sd.c.o (symbol from plugin)
+ .text          0x00000000        0x0 spec_uart.c.o (symbol from plugin)
+ .text          0x00000000        0x0 spi0.c.o (symbol from plugin)
+ .text          0x00000000        0x0 lrc_hw.c.o (symbol from plugin)
+ .text          0x00000000        0x0 p33.c.o (symbol from plugin)
+ .text          0x00000000        0x0 power_hw.c.o (symbol from plugin)
+ .text          0x00000000        0x0 power_wakeup.c.o (symbol from plugin)
+ .text          0x00000000        0x0 jpeg_codec.c.o (symbol from plugin)
+ .text          0x00000000        0x0 jpeg_encoder.c.o (symbol from plugin)
+ .text          0x00000000        0x0 jpeg_abr.c.o (symbol from plugin)
+ .text          0x00000000        0x0 subdevice_spec_jpeg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 camera_driver.c.o (symbol from plugin)
+ .text          0x00000000        0x0 camera_effect.c.o (symbol from plugin)
+ .text          0x00000000        0x0 jpeg_decoder.c.o (symbol from plugin)
+ .text          0x00000000        0x0 subdevice_uvc2jpeg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 subdevice_djpeg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dac.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pwm.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pap.c.o (symbol from plugin)
+ .text          0x00000000        0x0 imd.c.o (symbol from plugin)
+ .text          0x00000000        0x0 emi.c.o (symbol from plugin)
+ .text          0x00000000        0x0 vm_sfc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sdx_dev.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sdx_driver.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sdx_source.c.o (symbol from plugin)
+ .text          0x00000000        0x0 otg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 usb_phy.c.o (symbol from plugin)
+ .text          0x00000000        0x0 usb_setup.c.o (symbol from plugin)
+ .text          0x00000000        0x0 descriptor.c.o (symbol from plugin)
+ .text          0x00000000        0x0 video_device.c.o (symbol from plugin)
+ .text          0x00000000        0x0 videobuf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 device_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cache.c.o (symbol from plugin)
+ .text          0x00000000        0x0 lp_timer_hw.c.o (symbol from plugin)
+ .text          0x00000000        0x0 video.c.o (symbol from plugin)
+ .text          0x00000000        0x0 video_ppbuf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 isc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 osd.c.o (symbol from plugin)
+ .text          0x00000000        0x0 osd_font.c.o (symbol from plugin)
+ .text          0x00000000        0x0 osd_time.c.o (symbol from plugin)
+ .text          0x00000000        0x0 image_encode.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dma.c.o (symbol from plugin)
+ .text          0x00000000        0x0 download_loop.c.o (symbol from plugin)
+ .text          0x00000000        0x0 update_main.c.o (symbol from plugin)
+ .text          0x00000000        0x0 flash_fs_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dual_bank_passive_update.c.o (symbol from plugin)
+ .text          0x00000000        0x0 reserved_zone_update.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dev_upgrade_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 encrypt_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 video_server.c.o (symbol from plugin)
+ .text          0x00000000        0x0 video_pkg_server.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_pkg_if.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_pkg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_pkg_dev.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_pkg_head.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_pkg_idx.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_deep_sleep.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wl_sdio.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wl_hw_init.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wl_usb_to_sdio.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wl_sdio_host.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_phy_mac_lib.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_phy_mac_init.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_cfr_init.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_rf_init.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_rf_cal.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_soft_adj.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_pa_dpd.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wl_rfd_init.c.o (symbol from plugin)
+ .text          0x00000000        0x0 audio_server.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pcm_decoder.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pcm_encoder.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mp3_decoder.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wav_package.c.o (symbol from plugin)
+ .text          0x00000000        0x0 audio_dev.c.o (symbol from plugin)
+ .text          0x00000000        0x0 audio_ch_data_deal.c.o (symbol from plugin)
+ .text          0x00000000        0x0 time.c.o (symbol from plugin)
+ .text          0x00000000        0x0 string.c.o (symbol from plugin)
+ .text          0x00000000        0x0 weak.c.o (symbol from plugin)
+ .text          0x00000000        0x0 Vsprintf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mktime.c.o (symbol from plugin)
+ .text          0x00000000        0x0 yuv_soft_scalling.c.o (symbol from plugin)
+ .text          0x00000000        0x0 yuv_to_rgb.c.o (symbol from plugin)
+ .text          0x00000000        0x0 character_encoding.c.o (symbol from plugin)
+ .text          0x00000000        0x0 strtod.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mtst_mp3.o (symbol from plugin)
+ .text          0x00000000        0x0 ID3tag_skip.o (symbol from plugin)
+ .text          0x00000000        0x0 mpeg_synth.o (symbol from plugin)
+ .text          0x00000000        0x0 mpegaudio.o (symbol from plugin)
+ .text          0x00000000        0x0 layer3.o (symbol from plugin)
+ .text          0x00000000        0x0 mpeg_ctab.o (symbol from plugin)
+ .text          0x00000000        0x0 huffman.o (symbol from plugin)
+ .text          0x00000000        0x0 layer12.o (symbol from plugin)
+ .text          0x00000000        0x0 audio_drc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 audio_eq.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sw_drc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 audio_hw_crossover.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wifi_connect.c.o (symbol from plugin)
+ .text          0x00000000        0x0 net_device.c.o (symbol from plugin)
+ .text          0x00000000        0x0 netlink_socket.c.o (symbol from plugin)
+ .text          0x00000000        0x0 skbuff.c.o (symbol from plugin)
+ .text          0x00000000        0x0 spinlock.c.o (symbol from plugin)
+ .text          0x00000000        0x0 tasklet.c.o (symbol from plugin)
+ .text          0x00000000        0x0 todo.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wireless_main.c.o (symbol from plugin)
+ .text          0x00000000        0x0 simple_config.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rtmp_init.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rtmp_timer.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mlme.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ba_action.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rtusb_io.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_cmd.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_wpa.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_cfg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_sanity.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_aes.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_mac_usb.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_asic.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_wep.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_data.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_info.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_tkip.c.o (symbol from plugin)
+ .text          0x00000000        0x0 action.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rt_profile.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rt_main_dev.c.o (symbol from plugin)
+ .text          0x00000000        0x0 usb_main_dev.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_ioctl.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_mem_core.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wf_mem.c.o (symbol from plugin)
+ .text          0x00000000        0x0 tlsf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wl_mp_test.c.o (symbol from plugin)
+ .text          0x00000000        0x0 jl_todo.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ioctl.c.o (symbol from plugin)
+ .text          0x00000000        0x0 os_priv.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wext-core.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wext-priv.c.o (symbol from plugin)
+ .text          0x00000000        0x0 air_kiss.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rt_os_util.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rt_linux.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rt30xx.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rtmp_chip.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_auth.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_connect.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_sync.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_sanity.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_mlme.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_wpa.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_assoc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_data.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ap_autoChSel.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dfs.c.o (symbol from plugin)
+ .text          0x00000000        0x0 spectrum.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rtusb_bulk.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rtusb_data.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rt_channel.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rtmp_init_inf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 crypt_arc4.c.o (symbol from plugin)
+ .text          0x00000000        0x0 crypt_aes.c.o (symbol from plugin)
+ .text          0x00000000        0x0 crypt_hmac.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_sync.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_profile.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cmm_data_usb.c.o (symbol from plugin)
+ .text          0x00000000        0x0 p2p_cfg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rt_usb.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wait.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rt_usb_util.c.o (symbol from plugin)
+ .text          0x00000000        0x0 crypt_md5.c.o (symbol from plugin)
+ .text          0x00000000        0x0 crypt_sha2.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sockets.c.o (symbol from plugin)
+ .text          0x00000000        0x0 memp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 tcp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dns.c.o (symbol from plugin)
+ .text          0x00000000        0x0 timeouts.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ip.c.o (symbol from plugin)
+ .text          0x00000000        0x0 raw.c.o (symbol from plugin)
+ .text          0x00000000        0x0 tcp_in.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pbuf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 netif.c.o (symbol from plugin)
+ .text          0x00000000        0x0 def.c.o (symbol from plugin)
+ .text          0x00000000        0x0 udp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 tcp_out.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ip4_frag.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dhcp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 etharp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ip4_addr.c.o (symbol from plugin)
+ .text          0x00000000        0x0 igmp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ip4.c.o (symbol from plugin)
+ .text          0x00000000        0x0 icmp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ip6_frag.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dhcp6.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ip6_addr.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ip6.c.o (symbol from plugin)
+ .text          0x00000000        0x0 nd6.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mld6.c.o (symbol from plugin)
+ .text          0x00000000        0x0 icmp6.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ethernet.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sys_arch.c.o (symbol from plugin)
+ .text          0x00000000        0x0 LwIP.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ext_wireless_ethernetif.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wifi_raw_ethernetif.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cdp_server.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ctp_server.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dhcp_srv.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mssdp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ntp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sock_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 netdb.c.o (symbol from plugin)
+ .text          0x00000000        0x0 tcpip.c.o (symbol from plugin)
+ .text          0x00000000        0x0 err.c.o (symbol from plugin)
+ .text          0x00000000        0x0 stats.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mem.c.o (symbol from plugin)
+ .text          0x00000000        0x0 inet_chksum.c.o (symbol from plugin)
+ .text          0x00000000        0x0 init.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ethip6.c.o (symbol from plugin)
+ .text          0x00000000        0x0 bt_ethernetif.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wireless_ethernetif.c.o (symbol from plugin)
+ .text          0x00000000        0x0 lte_ethernetif.c.o (symbol from plugin)
+ .text          0x00000000        0x0 aes.c.o (symbol from plugin)
+ .text          0x00000000        0x0 platform_util.c.o (symbol from plugin)
+ .text          0x00000000        0x0 aes_alt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 hsm.c.o (symbol from plugin)
+ .text          0x00000000        0x0 http_cli.c.o (symbol from plugin)
+ .text          0x00000000        0x0 https_cli.c.o (symbol from plugin)
+ .text          0x00000000        0x0 http_server.c.o (symbol from plugin)
+ .text          0x00000000        0x0 http_vfs.c.o (symbol from plugin)
+ .text          0x00000000        0x0 http_functions.c.o (symbol from plugin)
+ .text          0x00000000        0x0 http_headers.c.o (symbol from plugin)
+ .text          0x00000000        0x0 json_tokener.c.o (symbol from plugin)
+ .text          0x00000000        0x0 json_util.c.o (symbol from plugin)
+ .text          0x00000000        0x0 json_object.c.o (symbol from plugin)
+ .text          0x00000000        0x0 arraylist.c.o (symbol from plugin)
+ .text          0x00000000        0x0 printbuf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 linkhash.c.o (symbol from plugin)
+ .text          0x00000000        0x0 debug.c.o (symbol from plugin)
+ .text          0x00000000        0x0 random_seed.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ftpd.c.o (symbol from plugin)
+ .text          0x00000000        0x0 vfs.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ctp_server.c.o (symbol from plugin)
+ .text          0x00000000        0x0 net_pkg_if.c.o (symbol from plugin)
+ .text          0x00000000        0x0 stream_core.c.o (symbol from plugin)
+ .text          0x00000000        0x0 jpeg_pkg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 net_avirt_pkg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dev_lbuf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 net_event.c.o (symbol from plugin)
+ .text          0x00000000        0x0 wlc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 aes_hw.c.o (symbol from plugin)
+ .text          0x00000000        0x0 eq.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sbc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 src.c.o (symbol from plugin)
+ .text          0x00000000        0x0 subdevice_dac.c.o (symbol from plugin)
+ .text          0x00000000        0x0 eq_design.c.o (symbol from plugin)
+ .text          0x00000000        0x0 math_fast_funtion.c.o (symbol from plugin)
+ .text          0x00000000        0x0 adc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 iis.c.o (symbol from plugin)
+ .text          0x00000000        0x0 plnk.c.o (symbol from plugin)
+ .text          0x00000000        0x0 spdif.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rand.c.o (symbol from plugin)
+ .text          0x00000000        0x0 vfprintf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 asprintf.c.o (symbol from plugin)
+ .text          0x00000000        0x0 assert.c.o (symbol from plugin)
+ .text          0x00000000        0x0 g711.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pkparse.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ctr_drbg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 net_sockets.c.o (symbol from plugin)
+ .text          0x00000000        0x0 bignum.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ssl_tls.c.o (symbol from plugin)
+ .text          0x00000000        0x0 entropy.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pkcs12.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pkcs5.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pk.c.o (symbol from plugin)
+ .text          0x00000000        0x0 oid.c.o (symbol from plugin)
+ .text          0x00000000        0x0 x509_crt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ecp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 x509.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ssl_msg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 entropy_poll.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cipher.c.o (symbol from plugin)
+ .text          0x00000000        0x0 certs.c.o (symbol from plugin)
+ .text          0x00000000        0x0 psa_util.c.o (symbol from plugin)
+ .text          0x00000000        0x0 nist_kw.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rsa.c.o (symbol from plugin)
+ .text          0x00000000        0x0 md.c.o (symbol from plugin)
+ .text          0x00000000        0x0 dhm.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ecp_curves.c.o (symbol from plugin)
+ .text          0x00000000        0x0 asn1parse.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pem.c.o (symbol from plugin)
+ .text          0x00000000        0x0 chacha20.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ecdh.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ssl_client.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sha256.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ssl_ciphersuites.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sha512.c.o (symbol from plugin)
+ .text          0x00000000        0x0 base64.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ssl_tls12_client.c.o (symbol from plugin)
+ .text          0x00000000        0x0 cipher_wrap.c.o (symbol from plugin)
+ .text          0x00000000        0x0 psa_crypto.c.o (symbol from plugin)
+ .text          0x00000000        0x0 hash_info.c.o (symbol from plugin)
+ .text          0x00000000        0x0 bignum_core.c.o (symbol from plugin)
+ .text          0x00000000        0x0 constant_time.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sha1.c.o (symbol from plugin)
+ .text          0x00000000        0x0 des.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pk_wrap.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ccm.c.o (symbol from plugin)
+ .text          0x00000000        0x0 gcm.c.o (symbol from plugin)
+ .text          0x00000000        0x0 psa_crypto_storage.c.o (symbol from plugin)
+ .text          0x00000000        0x0 chachapoly.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rsa_alt_helpers.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sha1_alt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sha256_alt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 everest.c.o (symbol from plugin)
+ .text          0x00000000        0x0 x25519.c.o (symbol from plugin)
+ .text          0x00000000        0x0 psa_crypto_client.c.o (symbol from plugin)
+ .text          0x00000000        0x0 md5.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ripemd160.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ecdsa.c.o (symbol from plugin)
+ .text          0x00000000        0x0 pkwrite.c.o (symbol from plugin)
+ .text          0x00000000        0x0 psa_crypto_slot_management.c.o (symbol from plugin)
+ .text          0x00000000        0x0 psa_crypto_rsa.c.o (symbol from plugin)
+ .text          0x00000000        0x0 psa_crypto_ecp.c.o (symbol from plugin)
+ .text          0x00000000        0x0 asn1write.c.o (symbol from plugin)
+ .text          0x00000000        0x0 poly1305.c.o (symbol from plugin)
+ .text          0x00000000        0x0 hmac_drbg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 Hacl_Curve25519_joined.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mem_heap_ram.c.o (symbol from plugin)
+ .text          0x00000000        0x0 sha_hw.c.o (symbol from plugin)
+ .text          0x00000000        0x0 video_decode_server.c.o (symbol from plugin)
+ .text          0x00000000        0x0 video_unpkg_server.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_unpkg_if.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_unpkg.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_unpkg_aud.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_unpkg_dev.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_unpkg_head.c.o (symbol from plugin)
+ .text          0x00000000        0x0 avi_uppkg_vid.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_core_api.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_core.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_battery.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_button.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_grid.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_pic.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_text.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_time.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_number.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_slider.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_slider_vert.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_watch.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_progress.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_progress_multi.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_rotate.c.o (symbol from plugin)
+ .text          0x00000000        0x0 window.c.o (symbol from plugin)
+ .text          0x00000000        0x0 layer.c.o (symbol from plugin)
+ .text          0x00000000        0x0 layout.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_p.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ascii.c.o (symbol from plugin)
+ .text          0x00000000        0x0 resfile.c.o (symbol from plugin)
+ .text          0x00000000        0x0 quicklz.c.o (symbol from plugin)
+ .text          0x00000000        0x0 rle.c.o (symbol from plugin)
+ .text          0x00000000        0x0 res_norflash.c.o (symbol from plugin)
+ .text          0x00000000        0x0 mem_var.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_textout.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_Hebrew.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_ascii.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_big5.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_gbk.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_ksc.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_other_language.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_sdfs.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_thai.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_Arabic.c.o (symbol from plugin)
+ .text          0x00000000        0x0 font_sjis.c.o (symbol from plugin)
+ .text          0x00000000        0x0 ui_circle.c.o (symbol from plugin)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x02000120         0x00800000         xr
+sdram            0x04000120         0x00800000         xrw
+ram0             0x01c00000         0x0007fd4c         xrw
+boot_info        0x01c7fd4c         0x00000034         xrw
+cache_ram        0x01f28000         0x00000000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD objs/apps/common/audio_music/audio_config.c.o
+LOAD ../../../../cpu/wl82/tools/sdk.elf.o
+LOAD objs/apps/common/audio_music/usb_audio_api.c.o
+LOAD objs/apps/common/camera/byd20a6/byd20a6.c.o
+LOAD objs/apps/common/camera/byd30a2/byd30a2.c.o
+LOAD objs/apps/common/camera/byd3720/byd3720.c.o
+LOAD objs/apps/common/camera/byd3901/byd3901.c.o
+LOAD objs/apps/common/camera/byd3a03/byd3a03.c.o
+LOAD objs/apps/common/camera/gc0307_dvp/gc0307.c.o
+LOAD objs/apps/common/camera/gc0308_dvp/gc0308.c.o
+LOAD objs/apps/common/camera/gc0309_dvp/gc0309.c.o
+LOAD objs/apps/common/camera/gc0310_spi/gc0310.c.o
+LOAD objs/apps/common/camera/gc0312_dvp/gc0312.c.o
+LOAD objs/apps/common/camera/gc0328_dvp/gc0328.c.o
+LOAD objs/apps/common/camera/gc0329_dvp/gc0329.c.o
+LOAD objs/apps/common/camera/gc032a_dvp/gc032a.c.o
+LOAD objs/apps/common/camera/gc2035_dvp/gc2035.c.o
+LOAD objs/apps/common/camera/gc2145_dvp/gc2145.c.o
+LOAD objs/apps/common/camera/h7375s/h7375s.c.o
+LOAD objs/apps/common/camera/ov7670_dvp/ov7670.c.o
+LOAD objs/apps/common/camera/pr2000k/pr2000k.c.o
+LOAD objs/apps/common/camera/xc7011_dvp/xc7011.c.o
+LOAD objs/apps/common/config/log_config/app_config.c.o
+LOAD objs/apps/common/config/log_config/lib_driver_config.c.o
+LOAD objs/apps/common/config/log_config/lib_system_config.c.o
+LOAD objs/apps/common/config/log_config/lib_update_config.c.o
+LOAD objs/apps/common/config/user_cfg.c.o
+LOAD objs/apps/common/debug/debug.c.o
+LOAD objs/apps/common/debug/debug_user.c.o
+LOAD objs/apps/common/iic/iic.c.o
+LOAD objs/apps/common/iic/software_iic.c.o
+LOAD objs/apps/common/jl_math/flfft_core_pi32v2.c.o
+LOAD objs/apps/common/jl_math/jl_fft.c.o
+LOAD objs/apps/common/jl_math/jl_math.c.o
+LOAD objs/apps/common/jl_math/nn_function_vec.c.o
+LOAD objs/apps/common/key/adkey.c.o
+LOAD objs/apps/common/key/iokey.c.o
+LOAD objs/apps/common/key/key_driver.c.o
+LOAD objs/apps/common/net/assign_macaddr.c.o
+LOAD objs/apps/common/net/config_network.c.o
+LOAD objs/apps/common/net/iperf_test.c.o
+LOAD objs/apps/common/net/platform_cfg.c.o
+LOAD objs/apps/common/net/testbox/client.c.o
+LOAD objs/apps/common/net/testbox/fsm.c.o
+LOAD objs/apps/common/net/testbox/wbcp.c.o
+LOAD objs/apps/common/net/voiceprint_cfg.c.o
+LOAD objs/apps/common/net/wifi_conf.c.o
+LOAD objs/apps/common/product_test_tool/communication.c.o
+LOAD objs/apps/common/product_test_tool/devices_control.c.o
+LOAD objs/apps/common/product_test_tool/product_main.c.o
+LOAD objs/apps/common/product_test_tool/product_net.c.o
+LOAD objs/apps/common/product_test_tool/product_port.c.o
+LOAD objs/apps/common/rf_fcc_tool/bt.c.o
+LOAD objs/apps/common/rf_fcc_tool/rf_fcc_main.c.o
+LOAD objs/apps/common/system/device_mount.c.o
+LOAD objs/apps/common/system/flash_write_protect.c.o
+LOAD objs/apps/common/system/init.c.o
+LOAD objs/apps/common/system/power_manage.c.o
+LOAD objs/apps/common/system/sdram_config_save_flash.c.o
+LOAD objs/apps/common/system/sdram_re_trim.c.o
+LOAD objs/apps/common/system/system_reset_reason.c.o
+LOAD objs/apps/common/system/system_vdd_clock.c.o
+LOAD objs/apps/common/system/version.c.o
+LOAD objs/apps/common/ui/GUI_GIF.c.o
+LOAD objs/apps/common/ui/font/fontinit.c.o
+LOAD objs/apps/common/ui/gif_api.c.o
+LOAD objs/apps/common/ui/lcd/lcd_ui_api.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_480x272_8bits.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_data_driver.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_drive.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_hx8357.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_ili9341.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_ili9481.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_ili9488.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_st7735s.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_st7789s.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_st7789v.c.o
+LOAD objs/apps/common/ui/lcd_driver/lcd_tm9486.c.o
+LOAD objs/apps/common/ui/touch_panel/ft6236.c.o
+LOAD objs/apps/common/ui/touch_panel/gt911.c.o
+LOAD objs/apps/common/ui/ui_action_video.c.o
+LOAD objs/apps/common/ui/ui_driver/interface/ui_platform.c.o
+LOAD objs/apps/common/update/fs_update.c.o
+LOAD objs/apps/common/update/http_update.c.o
+LOAD objs/apps/common/update/net_single_backup_update.c.o
+LOAD objs/apps/common/update/net_update.c.o
+LOAD objs/apps/common/update/update.c.o
+LOAD objs/apps/common/usb/device/cdc.c.o
+LOAD objs/apps/common/usb/device/descriptor.c.o
+LOAD objs/apps/common/usb/device/hid.c.o
+LOAD objs/apps/common/usb/device/msd.c.o
+LOAD objs/apps/common/usb/device/msd_upgrade.c.o
+LOAD objs/apps/common/usb/device/printer.c.o
+LOAD objs/apps/common/usb/device/ram_disk_circle.c.o
+LOAD objs/apps/common/usb/device/ram_disk_update.c.o
+LOAD objs/apps/common/usb/device/task_pc.c.o
+LOAD objs/apps/common/usb/device/uac.c.o
+LOAD objs/apps/common/usb/device/uac2.c.o
+LOAD objs/apps/common/usb/device/uac_stream.c.o
+LOAD objs/apps/common/usb/device/usb_device.c.o
+LOAD objs/apps/common/usb/device/user_setup.c.o
+LOAD objs/apps/common/usb/device/uvc.c.o
+LOAD objs/apps/common/usb/host/adb.c.o
+LOAD objs/apps/common/usb/host/aoa.c.o
+LOAD objs/apps/common/usb/host/audio.c.o
+LOAD objs/apps/common/usb/host/hid.c.o
+LOAD objs/apps/common/usb/host/usb_bulk_transfer.c.o
+LOAD objs/apps/common/usb/host/usb_ctrl_transfer.c.o
+LOAD objs/apps/common/usb/host/usb_host.c.o
+LOAD objs/apps/common/usb/host/usb_host_cdc.c.o
+LOAD objs/apps/common/usb/host/usb_storage.c.o
+LOAD objs/apps/common/usb/host/usb_video.c.o
+LOAD objs/apps/common/usb/host/usbnet.c.o
+LOAD objs/apps/common/usb/host/uvc_host.c.o
+LOAD objs/apps/common/usb/usb_config.c.o
+LOAD objs/apps/common/usb/usb_epbuf_manager.c.o
+LOAD objs/apps/common/usb/usb_host_config.c.o
+LOAD objs/apps/wifi_camera/app_database.c.o
+LOAD objs/apps/wifi_camera/app_main.c.o
+LOAD objs/apps/wifi_camera/board/wl82/board_dev_kit.c.o
+LOAD objs/apps/wifi_camera/board/wl82/board_develop.c.o
+LOAD objs/apps/wifi_camera/bt656_camera_get_yuv.c.o
+LOAD objs/apps/wifi_camera/get_yuv_data.c.o
+LOAD objs/apps/wifi_camera/jpeg2yuv.c.o
+LOAD objs/apps/wifi_camera/production_test.c.o
+LOAD objs/apps/wifi_camera/simple_avi_unpkg.c.o
+LOAD objs/apps/wifi_camera/spi_video.c.o
+LOAD objs/apps/wifi_camera/ui_camera_demo/camera_demo.c.o
+LOAD objs/apps/wifi_camera/ui_camera_demo/camera_lcd_only_show_demo.c.o
+LOAD objs/apps/wifi_camera/ui_camera_demo/key_demo.c.o
+LOAD objs/apps/wifi_camera/ui_camera_demo/mp3_play.c.o
+LOAD objs/apps/wifi_camera/ui_camera_demo/qr_code.c.o
+LOAD objs/apps/wifi_camera/ui_camera_demo/sd_play_jpg.c.o
+LOAD objs/apps/wifi_camera/ui_camera_demo/ui_demo.c.o
+LOAD objs/apps/wifi_camera/video_rec.c.o
+LOAD objs/apps/wifi_camera/wifi/ctp_cmd.c.o
+LOAD objs/apps/wifi_camera/wifi/ftpd_vfs_reg.c.o
+LOAD objs/apps/wifi_camera/wifi/media_file_list.c.o
+LOAD objs/apps/wifi_camera/wifi/net_video_rec.c.o
+LOAD objs/apps/wifi_camera/wifi/network_mssdp.c.o
+LOAD objs/apps/wifi_camera/wifi/packet.c.o
+LOAD objs/apps/wifi_camera/wifi/rt_talk_net.c.o
+LOAD objs/apps/wifi_camera/wifi/rt_talk_voice.c.o
+LOAD objs/apps/wifi_camera/wifi/stream/video_rt_tcp.c.o
+LOAD objs/apps/wifi_camera/wifi/stream/video_rt_udp.c.o
+LOAD objs/apps/wifi_camera/wifi/stream/video_rt_usr.c.o
+LOAD objs/apps/wifi_camera/wifi/stream_protocol.c.o
+LOAD objs/apps/wifi_camera/wifi/strm_video_rec.c.o
+LOAD objs/apps/wifi_camera/wifi/tx_camera_cWF/tx_camera_cWF.c.o
+LOAD objs/apps/wifi_camera/wifi/user_video_rec.c.o
+LOAD objs/apps/wifi_camera/wifi/user_video_rec2.c.o
+LOAD objs/apps/wifi_camera/wifi/video_playback.c.o
+LOAD objs/apps/wifi_camera/wifi/video_preview.c.o
+LOAD objs/apps/wifi_camera/wifi/wifi_app_task.c.o
+LOAD objs/apps/wifi_camera/yuv2jpeg_thumbnail.c.o
+LOAD objs/cpu/wl82/debug.c.o
+LOAD objs/cpu/wl82/iic.c.o
+LOAD objs/cpu/wl82/key/adc_api.c.o
+LOAD objs/cpu/wl82/key/ctmu.c.o
+LOAD objs/cpu/wl82/key/irflt.c.o
+LOAD objs/cpu/wl82/key/plcnt.c.o
+LOAD objs/cpu/wl82/key/rdec.c.o
+LOAD objs/cpu/wl82/port_waked_up.c.o
+LOAD objs/cpu/wl82/setup.c.o
+LOAD objs/include_lib/btctrler/version.z.S.o
+LOAD objs/include_lib/btstack/version.z.S.o
+LOAD objs/include_lib/driver/version.z.S.o
+LOAD objs/include_lib/media/version.z.S.o
+LOAD objs/include_lib/net/version.z.S.o
+LOAD objs/include_lib/server/version.z.S.o
+LOAD objs/include_lib/system/version.z.S.o
+LOAD objs/include_lib/update/version.z.S.o
+LOAD objs/include_lib/utils/version.z.S.o
+LOAD objs/lib/net/version.z.S.o
+LOAD objs/lib/server/version.z.S.o
+LOAD objs/lib/utils/version.z.S.o
+START GROUP
+LOAD ../../../../include_lib/newlib/pi32v2-lib/libm.a
+LOAD ../../../../include_lib/newlib/pi32v2-lib/libc.a
+LOAD ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a
+START GROUP
+LOAD ../../../../cpu/wl82/liba/system.a
+LOAD ../../../../cpu/wl82/liba/fs.a
+LOAD ../../../../cpu/wl82/liba/cfg_tool.a
+LOAD ../../../../cpu/wl82/liba/event.a
+LOAD ../../../../cpu/wl82/liba/cpu.a
+LOAD ../../../../cpu/wl82/liba/update.a
+LOAD ../../../../cpu/wl82/liba/video_rec_server.a
+LOAD ../../../../cpu/wl82/liba/wl_rf_common.a
+LOAD ../../../../cpu/wl82/liba/audio_server.a
+LOAD ../../../../cpu/wl82/liba/common_lib.a
+LOAD ../../../../cpu/wl82/liba/libaec.a
+LOAD ../../../../cpu/wl82/liba/libdns.a
+LOAD ../../../../cpu/wl82/liba/libjlsp.a
+LOAD ../../../../cpu/wl82/liba/lib_mp3_dec.a
+LOAD ../../../../cpu/wl82/liba/lib_usb_syn.a
+LOAD ../../../../cpu/wl82/liba/media_app.a
+LOAD ../../../../cpu/wl82/liba/wl_wifi_ap.a
+LOAD ../../../../cpu/wl82/liba/lwip_2_2_0.a
+LOAD ../../../../cpu/wl82/liba/stream_media_server.a
+LOAD ../../../../cpu/wl82/liba/libmbedtls_3_4_0.a
+LOAD ../../../../cpu/wl82/liba/iperf.a
+LOAD ../../../../cpu/wl82/liba/hsm.a
+LOAD ../../../../cpu/wl82/liba/http_cli.a
+LOAD ../../../../cpu/wl82/liba/https_cli.a
+LOAD ../../../../cpu/wl82/liba/http_server.a
+LOAD ../../../../cpu/wl82/liba/json.a
+LOAD ../../../../cpu/wl82/liba/ftpserver_new.a
+LOAD ../../../../cpu/wl82/liba/net_server.a
+LOAD ../../../../cpu/wl82/liba/libqrcode.a
+END GROUP
+LOAD ../../../../cpu/wl82/liba/video_dec_server.a
+LOAD ../../../../cpu/wl82/liba/ui.a
+LOAD ../../../../cpu/wl82/liba/res.a
+LOAD ../../../../cpu/wl82/liba/font.a
+LOAD ../../../../cpu/wl82/liba/ui_draw.a
+                0x00000034                BOOT_INFO_SIZE = 0x34
+                0x00000000                TLB_SIZE = 0x0
+                0x00800000                SDRAM_SIZE = 0x800000
+                0x0007fd4c                RAM0_SIZE = (((0x7fe00 - TLB_SIZE) - BOOT_INFO_SIZE) - 0x80)
+                0x01c7fd80                UPDATA_BEG = 0x1c7fd80
+                0x00000000                FREE_DACHE_WAY = 0x0
+                0x00000000                FREE_IACHE_WAY = 0x0
+                0x00000000                CACHE_RAM_SIZE = ((FREE_DACHE_WAY * 0x1000) + (FREE_IACHE_WAY * 0x1000))
+                0x02000120                . = ORIGIN (rom)
+
+.text           0x02000120    0xd4400
+                0x02000120                _text_rodata_begin = .
+                [!provide]                PROVIDE (text_rodata_begin, .)
+ *startup.S.o(.text)
+ .text          0x02000120      0x130 ../../../../cpu/wl82/liba/cpu.a(startup.S.o)
+                0x02000120                _start
+                0x02000122                wait_if_breakpoint
+                0x02000224                cpu1_start
+                0x02000238                exception_irq_handler
+ *(.boot_code)
+ .boot_code     0x02000250      0x2a0 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x02000292                boot_info_init
+                0x020002e8                boot_init_after_ram_ready
+                0x020002ea                boot_memmove
+                0x0200040c                boot_sdram_con_config
+ *(.text*)
+ .text          0x020004f0    0xa10be ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0200da24                __errno
+                0x0200da2c                __rt_local_irq_disable
+                0x0200da5c                __rt_local_irq_enable
+                0x0200dd38                cpu1_main
+                0x0200e2be                main
+                0x0201e448                update_result_get
+                0x0203200c                exception_analyze
+                0x020323aa                sp_ovf_unen
+                0x020323be                sp_ovf_en
+ .text          0x020a15ae        0x0 objs/include_lib/btctrler/version.z.S.o
+ .text          0x020a15ae        0x0 objs/include_lib/btstack/version.z.S.o
+ .text          0x020a15ae        0x0 objs/include_lib/driver/version.z.S.o
+ .text          0x020a15ae        0x0 objs/include_lib/media/version.z.S.o
+ .text          0x020a15ae        0x0 objs/include_lib/net/version.z.S.o
+ .text          0x020a15ae        0x0 objs/include_lib/server/version.z.S.o
+ .text          0x020a15ae        0x0 objs/include_lib/system/version.z.S.o
+ .text          0x020a15ae        0x0 objs/include_lib/update/version.z.S.o
+ .text          0x020a15ae        0x0 objs/include_lib/utils/version.z.S.o
+ .text          0x020a15ae        0x0 objs/lib/net/version.z.S.o
+ .text          0x020a15ae        0x0 objs/lib/server/version.z.S.o
+ .text          0x020a15ae        0x0 objs/lib/utils/version.z.S.o
+ .text          0x020a15ae       0x10 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-atoi.o)
+                0x020a15ae                atoi
+                0x020a15b6                _atoi_r
+ .text          0x020a15be        0x4 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-index.o)
+                0x020a15be                index
+ .text          0x020a15c2       0x38 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memcmp.o)
+                0x020a15c2                memcmp
+ .text          0x020a15fa        0x4 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-rindex.o)
+                0x020a15fa                rindex
+ .text          0x020a15fe       0x14 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strchr.o)
+                0x020a15fe                strchr
+ .text          0x020a1612       0xa0 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strcmp.o)
+                0x020a1612                strcmp
+ .text          0x020a16b2       0x6e ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strcpy.o)
+                0x020a16b2                strcpy
+ .text          0x020a1720        0xc ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strlen.o)
+                0x020a1720                strlen
+ .text          0x020a172c       0x1a ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strncmp.o)
+                0x020a172c                strncmp
+ .text          0x020a1746       0x26 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strncpy.o)
+                0x020a1746                strncpy
+ .text          0x020a176c       0x24 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strrchr.o)
+                0x020a176c                strrchr
+ .text          0x020a1790       0x2a ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strstr.o)
+                0x020a1790                strstr
+ .text          0x020a17ba       0x54 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtok_r.o)
+                0x020a17ba                __strtok_r
+                0x020a180a                strtok_r
+ .text          0x020a180e      0x108 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtol.o)
+                0x020a180e                _strtol_r
+                0x020a18fe                strtol
+ .text          0x020a1916       0xfe ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtoul.o)
+                0x020a1916                _strtoul_r
+                0x020a19fc                strtoul
+ .text          0x020a1a14        0x0 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-ctype_.o)
+ .text          0x020a1a14        0x0 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-impure.o)
+ .text          0x020a1a14       0x78 ../../../../cpu/wl82/liba/system.a(port_asm.S.o)
+                0x020a1a14                vSoftwareInterruptISR
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/system.a(movable.S.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/system.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/fs.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/cfg_tool.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/event.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/cpu.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/update.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/video_rec_server.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/wl_rf_common.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/audio_server.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/common_lib.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/wl_wifi_ap.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/lwip_2_2_0.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/stream_media_server.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/iperf.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/hsm.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/http_cli.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/http_server.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/json.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/ftpserver_new.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/net_server.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/video_dec_server.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/ui.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/res.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/font.a(version.z.o)
+ .text          0x020a1a8c        0x0 ../../../../cpu/wl82/liba/ui_draw.a(version.z.o)
+ .text          0x020a1a8c       0x62 ../../../../include_lib/newlib/pi32v2-lib/libm.a(lib_a-s_fpclassify.o)
+                0x020a1a8c                __fpclassifyd
+ .text          0x020a1aee       0x8e ../../../../include_lib/newlib/pi32v2-lib/libm.a(lib_a-s_modf.o)
+                0x020a1aee                modf
+ .text          0x020a1b7c       0x40 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-bsearch.o)
+                0x020a1b7c                bsearch
+ .text          0x020a1bbc        0xe ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-gmtime.o)
+                0x020a1bbc                gmtime
+ .text          0x020a1bca      0x150 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-gmtime_r.o)
+                0x020a1bca                gmtime_r
+ .text          0x020a1d1a       0x1a ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-islower.o)
+                0x020a1d1a                islower
+ .text          0x020a1d34       0x12 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-isspace.o)
+                0x020a1d34                isspace
+ .text          0x020a1d46       0x18 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memchr.o)
+                0x020a1d46                memchr
+ .text          0x020a1d5e       0x28 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memmem.o)
+                0x020a1d5e                memmem
+ .text          0x020a1d86       0x2c ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memset.o)
+                0x020a1d86                memset
+ .text          0x020a1db2      0x2ae ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-qsort.o)
+                0x020a1e1c                qsort
+ .text          0x020a2060       0x4e ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-rand.o)
+                0x020a2060                srand
+                0x020a2070                rand
+ .text          0x020a20ae       0x18 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strcat.o)
+                0x020a20ae                strcat
+ .text          0x020a20c6       0x46 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strncasecmp.o)
+                0x020a20c6                strncasecmp
+ .text          0x020a210c       0x36 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strpbrk.o)
+                0x020a210c                strpbrk
+ .text          0x020a2142        0xa ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strsep.o)
+                0x020a2142                strsep
+ .text          0x020a214c       0x24 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strspn.o)
+                0x020a214c                strspn
+ .text          0x020a2170       0x1a ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtoll.o)
+                0x020a2170                strtoll
+ .text          0x020a218a      0x15c ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-strtoll_r.o)
+                0x020a218a                _strtoll_r
+ .text          0x020a22e6       0x1e ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-tolower.o)
+                0x020a22e6                tolower
+ .text          0x020a2304       0x1e ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-toupper.o)
+                0x020a2304                toupper
+ .text          0x020a2322        0xc ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(subdf3.o)
+                0x020a2322                __subdf3
+ .text          0x020a232e       0x12 ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(udivdi3.o)
+                0x020a232e                __udivdi3
+ .text          0x020a2340      0x226 ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(udivmoddi4.o)
+                0x020a2340                __udivmoddi4
+ .text          0x020a2566       0x16 ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(umoddi3.o)
+                0x020a2566                __umoddi3
+ .text          0x020a257c      0x30e ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(adddf3.o)
+                0x020a25aa                __adddf3
+ .text          0x020a288a       0xc2 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-memcpy.o)
+                0x020a288a                memcpy
+                0x020a288a                memmove
+ .text          0x020a294c      0x1b8 ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(comparedf2.o)
+                0x020a294c                __ledf2
+                0x020a294c                __cmpdf2
+                0x020a29fc                __gedf2
+                0x020a2aa4                __unorddf2
+                0x020a2ae4                __eqdf2
+                0x020a2aec                __ltdf2
+                0x020a2af4                __nedf2
+                0x020a2afc                __gtdf2
+ .text          0x020a2b04      0x338 ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(divdf3.o)
+                0x020a2b2c                __divdf3
+ .text          0x020a2e3c       0x5c ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(divdi3.o)
+                0x020a2e3c                __divdi3
+ .text          0x020a2e98       0x54 ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(fixdfsi.o)
+                0x020a2e98                __fixdfsi
+ .text          0x020a2eec       0x4c ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(floatsidf.o)
+                0x020a2eec                __floatsidf
+ .text          0x020a2f38       0x34 ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(floatunsidf.o)
+                0x020a2f38                __floatunsidf
+ .text          0x020a2f6c      0x2ec ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(muldf3.o)
+                0x020a2f94                __muldf3
+ .text          0x020a3258      0x146 ../../../../include_lib/newlib/pi32v2-lib/libcompiler_rt.a(truncdfsf2.o)
+                0x020a3258                __truncdfsf2
+ *(.rodata*)
+ *fill*         0x020a339e        0x2 
+ .rodata.str1.16
+                0x020a33a0     0x3430 ../../../../cpu/wl82/tools/sdk.elf.o
+                               0x3428 (size before relaxing)
+ .rodata.str1.1
+                0x020a67d0     0x25d7 ../../../../cpu/wl82/tools/sdk.elf.o
+                               0x2611 (size before relaxing)
+ *fill*         0x020a8da7       0x19 
+ .rodata        0x020a8dc0    0x23f50 ../../../../cpu/wl82/tools/sdk.elf.o
+ .rodata.cst32  0x020ccd10       0x40 ../../../../cpu/wl82/tools/sdk.elf.o
+ .rodata.cst16  0x020ccd50       0x20 ../../../../cpu/wl82/tools/sdk.elf.o
+ .rodata.cst8   0x020ccd70        0x8 ../../../../cpu/wl82/tools/sdk.elf.o
+ .rodata        0x020ccd78      0x281 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-ctype_.o)
+                0x020ccef8                _ctype_
+ *fill*         0x020ccff9        0x3 
+ .rodata        0x020ccffc        0x4 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-impure.o)
+                0x020ccffc                _global_impure_ptr
+ .rodata.str1.1
+                0x020cd000        0x2 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-impure.o)
+ *(.LOG_TAG_CONST*)
+ *(.fat_data_code)
+                0x020cd004                . = ALIGN (0x4)
+ *fill*         0x020cd002        0x2 
+ *(.update_const)
+ *(.update_code)
+ .update_code   0x020cd004       0x98 ../../../../cpu/wl82/tools/sdk.elf.o
+ *(.bt_updata_ram_code)
+                0x020cd09c                . = ALIGN (0x4)
+                0x020cd09c                __VERSION_BEGIN = .
+ *(.sys.version)
+ .sys.version   0x020cd09c       0x1a objs/include_lib/btctrler/version.z.S.o
+ .sys.version   0x020cd0b6       0x19 objs/include_lib/btstack/version.z.S.o
+                0x020cd0b6                include_lib_btstack_version
+ .sys.version   0x020cd0cf       0x18 objs/include_lib/driver/version.z.S.o
+                0x020cd0cf                include_lib_driver_version
+ .sys.version   0x020cd0e7       0x17 objs/include_lib/media/version.z.S.o
+                0x020cd0e7                include_lib_media_version
+ .sys.version   0x020cd0fe       0x15 objs/include_lib/net/version.z.S.o
+                0x020cd0fe                include_lib_net_version
+ .sys.version   0x020cd113       0x18 objs/include_lib/server/version.z.S.o
+                0x020cd113                include_lib_server_version
+ .sys.version   0x020cd12b       0x18 objs/include_lib/system/version.z.S.o
+                0x020cd12b                include_lib_system_version
+ .sys.version   0x020cd143       0x18 objs/include_lib/update/version.z.S.o
+                0x020cd143                include_lib_update_version
+ .sys.version   0x020cd15b       0x17 objs/include_lib/utils/version.z.S.o
+                0x020cd15b                include_lib_utils_version
+ .sys.version   0x020cd172        0xe objs/lib/net/version.z.S.o
+                0x020cd172                lib_net_version
+ .sys.version   0x020cd180       0x10 objs/lib/server/version.z.S.o
+                0x020cd180                lib_server_version
+ .sys.version   0x020cd190        0xf objs/lib/utils/version.z.S.o
+                0x020cd190                lib_utils_version
+ .sys.version   0x020cd19f       0x10 ../../../../cpu/wl82/liba/system.a(version.z.o)
+                0x020cd19f                lib_system_version
+ .sys.version   0x020cd1af        0x0 ../../../../cpu/wl82/liba/fs.a(version.z.o)
+                0x020cd1af                lib_fs_version
+ .sys.version   0x020cd1af        0x0 ../../../../cpu/wl82/liba/cfg_tool.a(version.z.o)
+                0x020cd1af                lib_cfg_tool_version
+ .sys.version   0x020cd1af        0x0 ../../../../cpu/wl82/liba/event.a(version.z.o)
+                0x020cd1af                lib_event_version
+ .sys.version   0x020cd1af       0x11 ../../../../cpu/wl82/liba/cpu.a(version.z.o)
+                0x020cd1af                lib_driver_version
+ .sys.version   0x020cd1c0       0x10 ../../../../cpu/wl82/liba/update.a(version.z.o)
+                0x020cd1c0                lib_update_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/video_rec_server.a(version.z.o)
+                0x020cd1d0                lib_video_rec_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/wl_rf_common.a(version.z.o)
+                0x020cd1d0                lib_wl82_rf_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/audio_server.a(version.z.o)
+                0x020cd1d0                lib_audio_server_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/common_lib.a(version.z.o)
+                0x020cd1d0                lib_common_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/wl_wifi_ap.a(version.z.o)
+                0x020cd1d0                lib_wifi_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/lwip_2_2_0.a(version.z.o)
+                0x020cd1d0                lib_lwip_2_2_0_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/stream_media_server.a(version.z.o)
+                0x020cd1d0                lib_media_server_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(version.z.o)
+                0x020cd1d0                lib_mbedtls_3_4_0_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/iperf.a(version.z.o)
+                0x020cd1d0                lib_iperf_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/hsm.a(version.z.o)
+                0x020cd1d0                lib_hsm_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/http_cli.a(version.z.o)
+                0x020cd1d0                lib_httpcli_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/http_server.a(version.z.o)
+                0x020cd1d0                lib_http_server_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/json.a(version.z.o)
+                0x020cd1d0                lib_json_c_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/ftpserver_new.a(version.z.o)
+                0x020cd1d0                lib_ftpserver_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/net_server.a(version.z.o)
+                0x020cd1d0                lib_net_server_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/video_dec_server.a(version.z.o)
+                0x020cd1d0                lib_video_dec_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/ui.a(version.z.o)
+                0x020cd1d0                lib_ui_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/res.a(version.z.o)
+                0x020cd1d0                lib_res_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/font.a(version.z.o)
+                0x020cd1d0                lib_font_version
+ .sys.version   0x020cd1d0        0x0 ../../../../cpu/wl82/liba/ui_draw.a(version.z.o)
+                0x020cd1d0                lib_ui_draw_version
+                0x020cd1d0                __VERSION_END = .
+ *(.jlsp_code)
+                0x020cd1d0                . = ALIGN (0x4)
+ *(.jlsp_const)
+ *(.mp3_dec_sparse_code)
+ .mp3_dec_sparse_code
+                0x020cd1d0     0x1918 ../../../../cpu/wl82/tools/sdk.elf.o
+ *(.mp3_dec_sparse_const)
+ *(.mp3_dec_code)
+ .mp3_dec_code  0x020ceae8     0x2ee6 ../../../../cpu/wl82/tools/sdk.elf.o
+ *(.mp3_dec_const)
+ *fill*         0x020d19ce        0x2 
+ .mp3_dec_const
+                0x020d19d0     0x290a ../../../../cpu/wl82/tools/sdk.elf.o
+ *(.crossOver_sparse_code)
+                0x020d42dc                . = ALIGN (0x4)
+ *fill*         0x020d42da        0x2 
+                0x020d42dc                lcd_interface_begin = .
+ *(.lcd_if_info)
+ .lcd_if_info   0x020d42dc       0x2c ../../../../cpu/wl82/tools/sdk.elf.o
+                0x020d4308                lcd_interface_end = .
+                0x020d4308                ui_style_begin = .
+ *(.ui_style)
+ .ui_style      0x020d4308      0x168 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x020d4470                ui_style_end = .
+                0x020d4470                elm_event_handler_begin_JL = .
+ *(.elm_event_handler_JL)
+ .elm_event_handler_JL
+                0x020d4470       0x40 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x020d44b0                elm_event_handler_end_JL = .
+                0x020d44b0                elm_event_handler_begin_UPGRADE = .
+ *(.elm_event_handler_UPGRADE)
+                0x020d44b0                elm_event_handler_end_UPGRADE = .
+                0x020d44b0                elm_event_handler_begin_DIAL = .
+ *(.elm_event_handler_DIAL)
+                0x020d44b0                elm_event_handler_end_DIAL = .
+                0x020d44b0                control_event_handler_begin = .
+ *(.control_event_handler)
+                0x020d44b0                control_event_handler_end = .
+                0x020d44b0                control_ops_begin = .
+ *(.control_ops)
+ .control_ops   0x020d44b0       0x68 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x020d4518                control_ops_end = .
+                0x020d4518                battery_notify_begin = .
+ *(.battery_notify)
+                0x020d4518                battery_notify_end = .
+                0x020d4520                . = ALIGN (0x20)
+ *fill*         0x020d4518        0x8 
+                0x020d4520                _text_rodata_end = .
+                [!provide]                PROVIDE (text_rodata_end, .)
+                0x04000120                . = ORIGIN (sdram)
+
+.data           0x04000120     0x4414
+                0x04000120                . = ALIGN (0x4)
+ *(.ui_ram)
+ .ui_ram        0x04000120     0x15a4 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040016c4                . = ALIGN (0x4)
+                0x040016c4                _vfs_ops_begin = .
+                0x040016c4                PROVIDE (vfs_ops_begin, .)
+ *(.vfs_operations)
+ .vfs_operations
+                0x040016c4      0x258 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040016c4                nor_sdfile_vfs_ops
+                0x0400173c                sdfile_vfs_ops
+                0x040017b4                sdfile_ext_vfs_ops
+                0x0400182c                fat_sdfile_fat_ops
+                0x040018a4                jl_fat_vfs_ops
+                0x0400191c                _vfs_ops_end = .
+                0x0400191c                PROVIDE (vfs_ops_end, .)
+                0x0400191c                _initcall_begin = .
+                0x0400191c                PROVIDE (initcall_begin, .)
+ *(.initcall)
+ .initcall      0x0400191c       0x14 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0400191c                __initcall_app_update_init
+                0x04001920                __initcall_app_config_init
+                0x04001924                __initcall_video_server_init
+                0x04001928                __initcall_vpkg_server_init
+                0x0400192c                __initcall_audio_server_init
+                0x04001930                _initcall_end = .
+                0x04001930                PROVIDE (initcall_end, .)
+                0x04001930                _early_initcall_begin = .
+                0x04001930                PROVIDE (early_initcall_begin, .)
+ *(.early.initcall)
+ .early.initcall
+                0x04001930       0x14 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04001930                __initcall___sd_mutex_init
+                0x04001934                __initcall_app_version_check
+                0x04001938                __initcall_thread_fork_init
+                0x0400193c                __initcall_sdfile_init
+                0x04001940                __initcall_sys_event_init
+                0x04001944                _early_initcall_end = .
+                0x04001944                PROVIDE (early_initcall_end, .)
+                0x04001944                _late_initcall_begin = .
+                0x04001944                PROVIDE (late_initcall_begin, .)
+ *(.late.initcall)
+ .late.initcall
+                0x04001944       0x10 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04001944                __initcall_config_save_flash
+                0x04001948                __initcall_flash_mp3_open
+                0x0400194c                __initcall_wireless_net_init
+                0x04001950                __initcall_sdk_meky_check
+                0x04001954                _late_initcall_end = .
+                0x04001954                PROVIDE (late_initcall_end, .)
+                0x04001954                _platform_initcall_begin = .
+                0x04001954                PROVIDE (platform_initcall_begin, .)
+ *(.platform.initcall)
+ .platform.initcall
+                0x04001954        0x8 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04001954                __initcall_ui_demo_task_init
+                0x04001958                __initcall_syscfg_tools_init
+                0x0400195c                _platform_initcall_end = .
+                0x0400195c                PROVIDE (platform_initcall_end, .)
+                0x0400195c                _module_initcall_begin = .
+                0x0400195c                PROVIDE (module_initcall_begin, .)
+ *(.module.initcall)
+ .module.initcall
+                0x0400195c        0xc ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0400195c                __initcall_hw_iic_ops_link
+                0x04001960                __initcall_link_sw_iic0_data
+                0x04001964                __initcall_wait_completion_init
+                0x04001968                _module_initcall_end = .
+                0x04001968                PROVIDE (module_initcall_end, .)
+                0x04001968                _sys_event_handler_begin = .
+                0x04001968                PROVIDE (sys_event_handler_begin, .)
+ *(.sys_event.*)
+ .sys_event.device_event
+                0x04001968        0xc ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04001968                __static_event_device_event
+ .sys_event.sys_power_enent
+                0x04001974        0xc ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04001974                __static_event_sys_power_enent
+ .sys_event.key_event
+                0x04001980        0xc ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04001980                __static_event_key_event
+                0x0400198c                _sys_event_handler_end = .
+                0x0400198c                PROVIDE (sys_event_handler_end, .)
+                0x0400198c                _syscfg_ops_begin = .
+                0x0400198c                PROVIDE (syscfg_ops_begin, .)
+ *(.syscfg.2.ops)
+ .syscfg.2.ops  0x0400198c       0x1c ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0400198c                cfg_btif
+ *(.syscfg.1.ops)
+ .syscfg.1.ops  0x040019a8       0x1c ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040019a8                cfg_vm
+ *(.syscfg.0.ops)
+ .syscfg.0.ops  0x040019c4       0x1c ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040019c4                cfg_bin
+                0x040019e0                _syscfg_ops_end = .
+                0x040019e0                PROVIDE (syscfg_ops_end, .)
+                0x040019e0                _server_info_begin = .
+                0x040019e0                PROVIDE (server_info_begin, .)
+ *(.server_info)
+ .server_info   0x040019e0       0x60 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040019e0                video_server_info
+                0x040019f0                vpkg_server_info
+                0x04001a00                audio_server_info
+                0x04001a10                ctp_server_info
+                0x04001a20                video_dec_server_info
+                0x04001a30                vunpkg_server_info
+                0x04001a40                _server_info_end = .
+                0x04001a40                PROVIDE (server_info_end, .)
+                0x04001a40                _bus_device_begin = .
+                [!provide]                PROVIDE (bus_device_begin, .)
+ *(.bus_device)
+                0x04001a40                _bus_device_end = .
+                [!provide]                PROVIDE (bus_device_end, .)
+                0x04001a40                _cmd_interface_begin = .
+                [!provide]                PROVIDE (cmd_interface_begin, .)
+ *(.eff_cmd)
+                0x04001a40                _cmd_interface_end = .
+                [!provide]                PROVIDE (cmd_interface_end, .)
+                0x04001a40                _snap_interface_begin = .
+                [!provide]                PROVIDE (snap_interface_begin, .)
+ *(.snap_parm)
+                0x04001a40                _snap_interface_end = .
+                [!provide]                PROVIDE (snap_interface_end, .)
+                0x04001a40                _device_node_begin = .
+                0x04001a40                PROVIDE (device_node_begin, .)
+ *(.device)
+ .device        0x04001a40       0xc0 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04001a40                device_table
+                0x04001b00                _device_node_end = .
+                0x04001b00                PROVIDE (device_node_end, .)
+                0x04001b00                lp_target_begin = .
+                [!provide]                PROVIDE (lp_target_begin, .)
+ *(.lp_target)
+ .lp_target     0x04001b00       0xb8 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04001b00                key_lp_target
+                0x04001b08                ota_lp_target
+                0x04001b10                iic_lp_target
+                0x04001b18                adc_scan_lp_target
+                0x04001b20                usr_systimer_lp_target
+                0x04001b28                vm_lp_target
+                0x04001b30                uart_lp_target
+                0x04001b38                spi_lp_target
+                0x04001b40                sys_power_lp_target
+                0x04001b48                camera_lp_target
+                0x04001b50                dac_lp_target
+                0x04001b58                pwm_lp_target
+                0x04001b60                pap_lp_target
+                0x04001b68                imd_lp_target
+                0x04001b70                emi_lp_target
+                0x04001b78                norflash_lp_target
+                0x04001b80                sdx_lp_target
+                0x04001b88                usb_dev_lp_target
+                0x04001b90                dma_lp_target
+                0x04001b98                audio_cmd_lp_target
+                0x04001ba0                adc_lp_target
+                0x04001ba8                alnk_lp_target
+                0x04001bb0                plnk_lp_target
+                0x04001bb8                lp_target_end = .
+                [!provide]                PROVIDE (lp_target_end, .)
+                0x04001bb8                _ai_sdk_api_begin = .
+                [!provide]                PROVIDE (ai_sdk_api_begin, .)
+ *(.ai_sdk)
+                0x04001bb8                _ai_sdk_api_end = .
+                [!provide]                PROVIDE (ai_sdk_api_end, .)
+                0x04001bb8                config_target_begin = .
+                [!provide]                PROVIDE (config_target_begin, .)
+ *(.config_target)
+                0x04001bb8                config_target_end = .
+                [!provide]                PROVIDE (config_target_end, .)
+                0x04001bb8                _tool_interface_begin = .
+                [!provide]                PROVIDE (tool_interface_begin, .)
+ *(.tool_interface)
+                0x04001bb8                _tool_interface_end = .
+                [!provide]                PROVIDE (tool_interface_end, .)
+                0x04001bb8                _lcd_device_begin = .
+                0x04001bb8                PROVIDE (lcd_device_begin, .)
+ *(.lcd)
+ .lcd           0x04001bb8       0x70 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04001c28                _lcd_device_end = .
+                0x04001c28                PROVIDE (lcd_device_end, .)
+                0x04001c28                _camera_dev_begin = .
+                0x04001c28                PROVIDE (camera_dev_begin, .)
+ *(.camera_dev)
+ .camera_dev    0x04001c28      0x72c ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04002354                _camera_dev_end = .
+                0x04002354                PROVIDE (camera_dev_end, .)
+                0x04002354                _camera1_dev_begin = .
+                0x04002354                PROVIDE (camera1_dev_begin, .)
+ *(.camera1_dev)
+ .camera1_dev   0x04002354       0xd8 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0400242c                _camera1_dev_end = .
+                0x0400242c                PROVIDE (camera1_dev_end, .)
+                0x0400242c                _iic_device_begin = .
+                0x0400242c                PROVIDE (iic_device_begin, .)
+ *(.iic)
+ .iic           0x0400242c       0x30 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0400245c                _iic_device_end = .
+                0x0400245c                PROVIDE (iic_device_end, .)
+                0x0400245c                _video_pkg_sys_begin = .
+                0x0400245c                PROVIDE (video_pkg_sys_begin, .)
+ *(.video_pkg_sys)
+ .video_pkg_sys
+                0x0400245c       0x48 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0400245c                vpkg_fsys_ops
+                0x04002480                net_sys_ops
+                0x040024a4                _video_pkg_sys_end = .
+                0x040024a4                PROVIDE (video_pkg_sys_end, .)
+                0x040024a4                _video_pkg_begin = .
+                0x040024a4                PROVIDE (video_pkg_begin, .)
+ *(.video_pkg)
+ .video_pkg     0x040024a4       0x60 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040024a4                avi_pkg_ops
+                0x040024c4                net_jpeg_pkg_ops
+                0x040024e4                strm_pkg_ops
+                0x04002504                _video_pkg_end = .
+                0x04002504                PROVIDE (video_pkg_end, .)
+                0x04002504                . = ALIGN (0x4)
+                0x04002504                _app_begin = .
+                0x04002504                PROVIDE (app_begin, .)
+ *(.app)
+ .app           0x04002504       0x40 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04002544                _app_end = .
+                0x04002544                PROVIDE (app_end, .)
+                0x04002544                _static_hi_timer_begin = .
+                [!provide]                PROVIDE (static_hi_timer_begin, .)
+ *(.hi_timer)
+                0x04002544                _static_hi_timer_end = .
+                [!provide]                PROVIDE (static_hi_timer_end, .)
+                0x04002544                _sys_cpu_timer_begin = .
+                0x04002544                PROVIDE (sys_cpu_timer_begin, .)
+ *(.sys_cpu_timer)
+ .sys_cpu_timer
+                0x04002544       0x10 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04002544                cpu_timer4
+                0x04002554                _sys_cpu_timer_end = .
+                0x04002554                PROVIDE (sys_cpu_timer_end, .)
+                0x04002554                _gsensor_dev_begin = .
+                [!provide]                PROVIDE (gsensor_dev_begin, .)
+ *(.gsensor_dev)
+                0x04002554                _gsensor_dev_end = .
+                [!provide]                PROVIDE (gsensor_dev_end, .)
+                0x04002554                _clock_critical_handler_begin = .
+                0x04002554                PROVIDE (clock_critical_handler_begin, .)
+ *(.clock_critical_txt)
+ .clock_critical_txt
+                0x04002554       0x18 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04002554                clock_port
+                0x0400255c                clock_timer1
+                0x04002564                clock_sdx
+                0x0400256c                _clock_critical_handler_end = .
+                0x0400256c                PROVIDE (clock_critical_handler_end, .)
+                0x0400256c                . = ALIGN (0x4)
+                0x0400256c                _audio_decoder_begin = .
+                0x0400256c                PROVIDE (audio_decoder_begin, .)
+ *(.audio_decoder)
+ .audio_decoder
+                0x0400256c       0x70 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0400256c                pcm_decoder_ops
+                0x040025a4                mp3_decoder
+                0x040025dc                _audio_decoder_end = .
+                0x040025dc                PROVIDE (audio_decoder_end, .)
+                0x040025dc                _audio_package_begin = .
+                0x040025dc                PROVIDE (audio_package_begin, .)
+ *(.audio_package)
+ .audio_package
+                0x040025dc       0x30 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040025dc                pcm_package_ops
+                0x040025f4                wav_package_ops
+                0x0400260c                _audio_package_end = .
+                0x0400260c                PROVIDE (audio_package_end, .)
+                0x0400260c                _audio_effect_begin = .
+                0x0400260c                PROVIDE (audio_effect_begin, .)
+ *(.audio_effect)
+                0x0400260c                _audio_effect_end = .
+                0x0400260c                PROVIDE (audio_effect_end, .)
+                0x0400260c                _audio_hwaccel_begin = .
+                [!provide]                PROVIDE (audio_hwaccel_begin, .)
+ *(.audio_hwaccel)
+ .audio_hwaccel
+                0x0400260c       0x20 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0400262c                _audio_hwaccel_end = .
+                [!provide]                PROVIDE (audio_hwaccel_end, .)
+                0x0400262c                _audio_output_handler_begin = .
+                0x0400262c                PROVIDE (audio_output_handler_begin, .)
+ *(.audio_output_handler)
+                0x0400262c                _audio_output_handler_end = .
+                0x0400262c                PROVIDE (audio_output_handler_end, .)
+                0x0400262c                _audio_input_handler_begin = .
+                0x0400262c                PROVIDE (audio_input_handler_begin, .)
+ *(.audio_input_handler)
+                0x0400262c                _audio_input_handler_end = .
+                0x0400262c                PROVIDE (audio_input_handler_end, .)
+                0x0400262c                _audio_subdev_begin = .
+                0x0400262c                PROVIDE (audio_subdev_begin, .)
+ *(.audio_subdev.0)
+ .audio_subdev.0
+                0x0400262c       0x24 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0400262c                subdev_pcm_enc
+                0x04002638                subdev_dac
+                0x04002644                subdev_iis_dec
+ *(.audio_subdev.1)
+ *(.audio_subdev.2)
+ *(.audio_subdev.3)
+ .audio_subdev.3
+                0x04002650       0x30 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04002650                subdev_adc
+                0x0400265c                subdev_iis_enc
+                0x04002668                subdev_plnk
+                0x04002674                subdev_spdif
+                0x04002680                _audio_subdev_end = .
+                0x04002680                PROVIDE (audio_subdev_end, .)
+                0x04002680                _fm_dev_begin = .
+                [!provide]                PROVIDE (fm_dev_begin, .)
+ *(.fm_dev)
+                0x04002680                _fm_dev_end = .
+                [!provide]                PROVIDE (fm_dev_end, .)
+                0x04002680                _video_dev_begin = .
+                0x04002680                PROVIDE (video_dev_begin, .)
+ *(.video_device)
+ .video_device  0x04002680      0x118 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04002798                _video_dev_end = .
+                0x04002798                PROVIDE (video_dev_end, .)
+                0x04002798                _video_subdev_begin = .
+                0x04002798                PROVIDE (video_subdev_begin, .)
+ *(.video_subdev.0)
+ .video_subdev.0
+                0x04002798       0x28 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04002798                camera_subdev
+                0x040027ac                djpeg_subdev
+ *(.video_subdev.1)
+ *(.video_subdev.2)
+ *(.video_subdev.3)
+ .video_subdev.3
+                0x040027c0       0x14 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040027c0                mjpg_spec_stream_subdev
+ *(.video_subdev.4)
+ .video_subdev.4
+                0x040027d4       0x14 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040027d4                uvc_subdev
+ *(.video_subdev.5)
+                0x040027e8                _video_subdev_end = .
+                0x040027e8                PROVIDE (video_subdev_end, .)
+                0x040027e8                . = ALIGN (0x4)
+                0x040027e8                _ctp_mapping_tab_begin = .
+                0x040027e8                PROVIDE (ctp_mapping_tab_begin, .)
+                0x040027e8                _ctp_mapping_tab_system_cmd_begin = .
+                [!provide]                PROVIDE (ctp_mapping_tab_system_cmd_begin, .)
+ *(.ctp_system_cmd)
+ .ctp_system_cmd
+                0x040027e8      0x208 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040027e8                ctp_system_cmd_tab
+                0x040029f0                _ctp_mapping_tab_system_cmd_end = .
+                [!provide]                PROVIDE (ctp_mapping_tab_system_cmd_end, .)
+                0x040029f0                _ctp_mapping_tab_video_cmd_begin = .
+                [!provide]                PROVIDE (ctp_mapping_tab_video_cmd_begin, .)
+ *(.ctp_video_cmd)
+ .ctp_video_cmd
+                0x040029f0      0x244 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x040029f0                ctp_video_cmd_tab
+                0x04002c34                _ctp_mapping_tab_video_cmd_end = .
+                [!provide]                PROVIDE (ctp_mapping_tab_video_cmd_end, .)
+                0x04002c34                _ctp_mapping_tab_photo_cmd_begin = .
+                [!provide]                PROVIDE (ctp_mapping_tab_photo_cmd_begin, .)
+ *(.ctp_photo_cmd)
+ .ctp_photo_cmd
+                0x04002c34       0x3c ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04002c34                ctp_photo_cmd_tab
+                0x04002c70                _ctp_mapping_tab_photo_cmd_end = .
+                [!provide]                PROVIDE (ctp_mapping_tab_photo_cmd_end, .)
+                0x04002c70                _ctp_mapping_tab_end = .
+                0x04002c70                PROVIDE (ctp_mapping_tab_end, .)
+                0x04002c70                _net_video_stream_sub_begin = .
+                0x04002c70                PROVIDE (net_video_stream_sub_begin, .)
+ *(.net_video_stream)
+ .net_video_stream
+                0x04002c70       0x48 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x04002cb8                _net_video_stream_sub_end = .
+                0x04002cb8                PROVIDE (net_video_stream_sub_end, .)
+                0x04002cb8                . = ALIGN (0x4)
+ *(.data)
+ *fill*         0x04002cb8        0x8 
+ .data          0x04002cc0     0x1448 ../../../../cpu/wl82/tools/sdk.elf.o
+ .data          0x04004108        0x4 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-ctype_.o)
+                0x04004108                __ctype_ptr__
+ .data          0x0400410c      0x428 ../../../../include_lib/newlib/pi32v2-lib/libc.a(lib_a-impure.o)
+                0x0400410c                _impure_ptr
+                0x04004534                . = ALIGN (0x4)
+
+.bss            0x04004540   0x1066bc
+ *(.bss)
+ .bss           0x04004540    0xd1ef0 ../../../../cpu/wl82/tools/sdk.elf.o
+ *(COMMON)
+ *(.mem_heap)
+ *(.memp_memory_x)
+ .memp_memory_x
+                0x040d6430    0x33ec3 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x0410a2f4                . = ALIGN (0x4)
+ *fill*         0x0410a2f3        0x1 
+ *(.os_port_bss)
+ *(.os_bss)
+ .os_bss        0x0410a2f4      0x908 ../../../../cpu/wl82/tools/sdk.elf.o
+ *(.update_bss)
+                0x0410abfc                . = ALIGN (0x4)
+                0x0410ac00                _HEAP_BEGIN = (((. + 0x1f) / 0x20) * 0x20)
+                0x0410ac00                PROVIDE (HEAP_BEGIN, (((. + 0x1f) / 0x20) * 0x20))
+                0x04800100                _HEAP_END = ((0x4000120 + SDRAM_SIZE) - 0x20)
+                0x04800100                PROVIDE (HEAP_END, ((0x4000120 + SDRAM_SIZE) - 0x20))
+                0x006f5500                _MALLOC_SIZE = (_HEAP_END - _HEAP_BEGIN)
+                [!provide]                PROVIDE (MALLOC_SIZE, (_HEAP_END - _HEAP_BEGIN))
+                0x01c00000                . = ORIGIN (ram0)
+
+.ram0_data      0x01c00000     0xb92c
+                0x01c00000                _ram_text_rodata_begin = .
+                [!provide]                PROVIDE (ram_text_rodata_begin, .)
+                0x01c00000                _VM_CODE_START = .
+ *(.vm)
+                0x01c00000                _VM_CODE_END = .
+                0x01c00000                . = ALIGN (0x4)
+                0x01c00000                _SPI_CODE_START = .
+ *(.spi_code)
+ .spi_code      0x01c00000      0xc78 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c004c8                read_flash_id
+                0x01c00588                flash_write_protect_init
+                0x01c00602                flash_addr2cpu_addr
+                0x01c00612                sfc_drop_cache
+                0x01c006ea                norflash_erase
+                0x01c00994                cpu_addr2flash_addr
+                0x01c009a4                norflash_enter_spi_code
+                0x01c009e4                norflash_eraser_otp
+                0x01c00aaa                norflash_exit_spi_code
+                0x01c00ae2                norflash_read_otp
+                0x01c00b46                norflash_read_otp_general
+                0x01c00bc2                norflash_spi_cs
+                0x01c00bcc                norflash_spi_read_byte
+                0x01c00bd4                norflash_spi_write_byte
+                0x01c00bf2                norflash_wait_busy
+                0x01c00bfa                norflash_write_otp
+                0x01c00c68                sfc_protect
+                0x01c00c74                sfc_resume
+                0x01c00c76                sfc_suspend
+                0x01c00c78                . = ALIGN (0x4)
+                0x01c00c78                _SPI_CODE_END = .
+ *(.sdram_re_trim_code)
+ *(.flushinv_icache)
+ .flushinv_icache
+                0x01c00c78      0x298 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c00c78                icache_flush
+                0x01c00e00                cache_way_config
+ .flushinv_icache
+                0x01c00f10       0x5e ../../../../cpu/wl82/liba/system.a(movable.S.o)
+                0x01c00f10                movable_swi_entry
+ *(.volatile_ram_code)
+ .volatile_ram_code
+                0x01c00f6e     0x1b1e ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c00f6e                __local_irq_disable
+                0x01c00f86                __local_irq_enable
+                0x01c00fa2                cpu_irq_disabled
+ *(.dlmalloc_code)
+ .dlmalloc_code
+                0x01c02a8c     0x2eb8 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c0592e                memory_init
+ *(.dlmalloc_const)
+ *(.mem_heap_code)
+ *(.mem_heap_const)
+                0x01c05944                _os_begin = .
+                [!provide]                PROVIDE (os_begin, .)
+ *(.os_code)
+ .os_code       0x01c05944     0x442e ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c08e28                OS_ClrPending
+                0x01c09b38                isr_check_key
+ *(.os_const)
+ *(.os_str)
+ .os_str        0x01c09d72      0x9d0 ../../../../cpu/wl82/tools/sdk.elf.o
+ *(.os_data)
+ *fill*         0x01c0a742        0x2 
+ .os_data       0x01c0a744       0x54 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c0a74c                CurrentTCB
+                0x01c0a760                highCurrentTCB
+ *(.os_critical_code)
+ .os_critical_code
+                0x01c0a798       0xde ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c0a798                jiffies_half_msec
+                0x01c0a7f2                jiffies_msec
+                0x01c0a7fa                os_current_task
+ *(.os_port_code)
+ *(.os_port_data)
+ *(.os_port_const)
+                0x01c0a876                _os_end = .
+                [!provide]                PROVIDE (os_end, .)
+ *(*.rf.text.cache.L2.rf_trim)
+ .rf.text.cache.L2.rf_trim
+                0x01c0a876      0xe64 ../../../../cpu/wl82/tools/sdk.elf.o
+ *(*.text.cache.L1)
+ *(*.text.cache.L2)
+                0x01c0b6dc                . = ALIGN (0x4)
+ *fill*         0x01c0b6da        0x2 
+                0x01c0b6dc                _ram_text_rodata_end = .
+                [!provide]                PROVIDE (ram_text_rodata_end, .)
+ *(.volatile_ram)
+ *fill*         0x01c0b6dc        0x4 
+ .volatile_ram  0x01c0b6e0      0x24c ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c0b6ec                cpu_lock_cnt
+                0x01c0b6f4                irq_lock_cnt
+ *(.non_volatile_ram)
+ *(.fft_data)
+ *(.deepsleep_target)
+                0x01c0b92c                . = ALIGN (0x4)
+
+.ram0_bss       0x01c0b92c     0xafac
+                0x01c0b92c                . = ALIGN (0x4)
+ *(.the_debug_isr_stack_c0)
+ *(.the_debug_isr_stack_c1)
+ *(.stack_magic)
+ *(.stack_magic0)
+                0x01c0b92c                . = ALIGN (0x4)
+                0x01c0b92c                _stack_info_begin = .
+                [!provide]                PROVIDE (stack_info_begin, .)
+ *(.cpu0_ustack)
+ .cpu0_ustack   0x01c0b92c      0x300 ../../../../cpu/wl82/liba/cpu.a(startup.S.o)
+                0x01c0bc2c                _cpu0_ustack
+                0x01c0bc2c                _cpu0_sstack_begin = .
+                0x01c0bc2c                PROVIDE (cpu0_sstack_begin, .)
+ *(.cpu0_sstack)
+ .cpu0_sstack   0x01c0bc2c     0x1000 ../../../../cpu/wl82/liba/cpu.a(startup.S.o)
+                0x01c0cc2c                _cpu0_sstack
+                0x01c0cc2c                _cpu0_sstack_end = .
+                0x01c0cc2c                PROVIDE (cpu0_sstack_end, .)
+ *(.cpu1_ustack)
+ .cpu1_ustack   0x01c0cc2c      0x300 ../../../../cpu/wl82/liba/cpu.a(startup.S.o)
+                0x01c0cf2c                _cpu1_ustack
+                0x01c0cf2c                _cpu1_sstack_begin = .
+                0x01c0cf2c                PROVIDE (cpu1_sstack_begin, .)
+ *(.cpu1_sstack)
+ .cpu1_sstack   0x01c0cf2c     0x1000 ../../../../cpu/wl82/liba/cpu.a(startup.S.o)
+                0x01c0df2c                _cpu1_sstack
+                0x01c0df2c                _cpu1_sstack_end = .
+                0x01c0df2c                PROVIDE (cpu1_sstack_end, .)
+                0x01c0df2c                _stack_info_end = .
+                [!provide]                PROVIDE (stack_info_end, .)
+ *(.sram)
+ *fill*         0x01c0df2c       0x14 
+ .sram          0x01c0df40     0x8998 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c15740                cpu1_run_flag
+                0x01c168d8                . = ALIGN (0x4)
+                0x01c168d8                _usb_data_begin = .
+                [!provide]                PROVIDE (usb_data_begin, .)
+ *(.usb_h_bss)
+ *(.usb_g_bss)
+ *(.usb_h_dma)
+ *(.usb_config_var)
+ *(.usb_msd_dma)
+ *(.usb_fifo)
+ *(.mass_storage)
+ *(.uac_var)
+ *(.uac_rx)
+ *(.usb_h_udisk)
+ *(.cdc_var)
+                0x01c168d8                _usb_data_end = .
+                [!provide]                PROVIDE (usb_data_end, .)
+                0x01c168d8                . = ALIGN (0x4)
+                0x01c168e0                _RAM_HEAP_BEGIN = (((. + 0x1f) / 0x20) * 0x20)
+                0x01c168e0                PROVIDE (RAM_HEAP_BEGIN, (((. + 0x1f) / 0x20) * 0x20))
+                0x01c7fd2c                _RAM_HEAP_END = (((0x1c00000 + TLB_SIZE) + RAM0_SIZE) - 0x20)
+                0x01c7fd2c                PROVIDE (RAM_HEAP_END, (((0x1c00000 + TLB_SIZE) + RAM0_SIZE) - 0x20))
+                0x0006944c                _RAM_MALLOC_SIZE = (_RAM_HEAP_END - _RAM_HEAP_BEGIN)
+                0x0006944c                PROVIDE (RAM_MALLOC_SIZE, (_RAM_HEAP_END - _RAM_HEAP_BEGIN))
+                0x01c7fd4c                . = ORIGIN (boot_info)
+
+.boot_info      0x01c7fd4c       0x34
+ *(.boot_info)
+ .boot_info     0x01c7fd4c       0x34 ../../../../cpu/wl82/tools/sdk.elf.o
+                0x01c7fd80                . = ALIGN (0x4)
+                0x01f28000                . = ORIGIN (cache_ram)
+
+.cache_ram_data
+                0x01f28000        0x0
+                0x01f28000                . = ALIGN (0x4)
+
+.cache_ram_bss  0x01f28000        0x0
+                0x01f28000                . = ALIGN (0x4)
+                0x02000120                text_begin = ADDR (.text)
+                0x000d4400                text_size = SIZEOF (.text)
+                [!provide]                PROVIDE (text_size, SIZEOF (.text))
+                0x04004540                bss_begin = ADDR (.bss)
+                0x001066bc                bss_size = SIZEOF (.bss)
+                [!provide]                PROVIDE (bss_size, SIZEOF (.bss))
+                0x04000120                data_vma = ADDR (.data)
+                0x020d4520                data_lma = (text_begin + SIZEOF (.text))
+                0x00004414                data_size = SIZEOF (.data)
+                [!provide]                PROVIDE (data_size, SIZEOF (.data))
+                0x01c0b92c                _ram0_bss_vma = ADDR (.ram0_bss)
+                0x0000afac                _ram0_bss_size = SIZEOF (.ram0_bss)
+                0x0000afac                PROVIDE (ram0_bss_size, SIZEOF (.ram0_bss))
+                0x01c00000                _ram0_data_vma = ADDR (.ram0_data)
+                0x020d8934                _ram0_data_lma = ((text_begin + SIZEOF (.text)) + SIZEOF (.data))
+                0x0000b92c                _ram0_data_size = SIZEOF (.ram0_data)
+                0x0000b92c                PROVIDE (ram0_data_size, SIZEOF (.ram0_data))
+                0x01f28000                PROVIDE (cache_ram_bss_vma, ADDR (.cache_ram_bss))
+                0x00000000                PROVIDE (cache_ram_bss_size, SIZEOF (.cache_ram_bss))
+                0x01f28000                PROVIDE (cache_ram_data_vma, ADDR (.cache_ram_data))
+                0x020e4260                PROVIDE (cache_ram_data_lma, (((text_begin + SIZEOF (.text)) + SIZEOF (.data)) + SIZEOF (.ram0_data)))
+                0x00000000                PROVIDE (cache_ram_data_size, SIZEOF (.cache_ram_data))
+END GROUP
+OUTPUT(../../../../cpu/wl82/tools/sdk.elf elf32-pi32v2)
+
+.debug_str      0x00000000    0x58991
+ .debug_str     0x00000000    0x58991 ../../../../cpu/wl82/tools/sdk.elf.o
+                              0x5f80f (size before relaxing)
+
+.debug_loc      0x00000000    0x72fa7
+ .debug_loc     0x00000000    0x72fa7 ../../../../cpu/wl82/tools/sdk.elf.o
+
+.debug_abbrev   0x00000000     0x1202
+ .debug_abbrev  0x00000000     0x118a ../../../../cpu/wl82/tools/sdk.elf.o
+ .debug_abbrev  0x0000118a       0x28 ../../../../cpu/wl82/liba/system.a(port_asm.S.o)
+ .debug_abbrev  0x000011b2       0x28 ../../../../cpu/wl82/liba/system.a(movable.S.o)
+ .debug_abbrev  0x000011da       0x28 ../../../../cpu/wl82/liba/cpu.a(startup.S.o)
+
+.debug_info     0x00000000   0x227539
+ .debug_info    0x00000000   0x227165 ../../../../cpu/wl82/tools/sdk.elf.o
+ .debug_info    0x00227165       0xfd ../../../../cpu/wl82/liba/system.a(port_asm.S.o)
+ .debug_info    0x00227262       0xee ../../../../cpu/wl82/liba/system.a(movable.S.o)
+ .debug_info    0x00227350      0x1e9 ../../../../cpu/wl82/liba/cpu.a(startup.S.o)
+
+.debug_ranges   0x00000000     0xc788
+ .debug_ranges  0x00000000     0xc788 ../../../../cpu/wl82/tools/sdk.elf.o
+
+.debug_macinfo  0x00000000        0x1
+ .debug_macinfo
+                0x00000000        0x1 ../../../../cpu/wl82/tools/sdk.elf.o
+
+.debug_pubnames
+                0x00000000    0x30ce4
+ .debug_pubnames
+                0x00000000    0x30ce4 ../../../../cpu/wl82/tools/sdk.elf.o
+
+.debug_pubtypes
+                0x00000000    0x49809
+ .debug_pubtypes
+                0x00000000    0x49809 ../../../../cpu/wl82/tools/sdk.elf.o
+
+.debug_frame    0x00000000    0x197f4
+ .debug_frame   0x00000000    0x197f4 ../../../../cpu/wl82/tools/sdk.elf.o
+
+.debug_line     0x00000000    0xd1a2e
+ .debug_line    0x00000000    0xd113d ../../../../cpu/wl82/tools/sdk.elf.o
+ .debug_line    0x000d113d       0x2c objs/include_lib/btctrler/version.z.S.o
+ .debug_line    0x000d1169       0x2c objs/include_lib/btstack/version.z.S.o
+ .debug_line    0x000d1195       0x2c objs/include_lib/driver/version.z.S.o
+ .debug_line    0x000d11c1       0x2c objs/include_lib/media/version.z.S.o
+ .debug_line    0x000d11ed       0x2c objs/include_lib/net/version.z.S.o
+ .debug_line    0x000d1219       0x2c objs/include_lib/server/version.z.S.o
+ .debug_line    0x000d1245       0x2c objs/include_lib/system/version.z.S.o
+ .debug_line    0x000d1271       0x2c objs/include_lib/update/version.z.S.o
+ .debug_line    0x000d129d       0x2c objs/include_lib/utils/version.z.S.o
+ .debug_line    0x000d12c9       0x2c objs/lib/net/version.z.S.o
+ .debug_line    0x000d12f5       0x2c objs/lib/server/version.z.S.o
+ .debug_line    0x000d1321       0x2c objs/lib/utils/version.z.S.o
+ .debug_line    0x000d134d       0xca ../../../../cpu/wl82/liba/system.a(port_asm.S.o)
+ .debug_line    0x000d1417       0xb7 ../../../../cpu/wl82/liba/system.a(movable.S.o)
+ .debug_line    0x000d14ce       0x2c ../../../../cpu/wl82/liba/system.a(version.z.o)
+ .debug_line    0x000d14fa       0x2c ../../../../cpu/wl82/liba/fs.a(version.z.o)
+ .debug_line    0x000d1526       0x2c ../../../../cpu/wl82/liba/cfg_tool.a(version.z.o)
+ .debug_line    0x000d1552       0x2c ../../../../cpu/wl82/liba/event.a(version.z.o)
+ .debug_line    0x000d157e       0xe8 ../../../../cpu/wl82/liba/cpu.a(startup.S.o)
+ .debug_line    0x000d1666       0x2c ../../../../cpu/wl82/liba/cpu.a(version.z.o)
+ .debug_line    0x000d1692       0x2c ../../../../cpu/wl82/liba/update.a(version.z.o)
+ .debug_line    0x000d16be       0x2c ../../../../cpu/wl82/liba/video_rec_server.a(version.z.o)
+ .debug_line    0x000d16ea       0x2c ../../../../cpu/wl82/liba/wl_rf_common.a(version.z.o)
+ .debug_line    0x000d1716       0x2c ../../../../cpu/wl82/liba/audio_server.a(version.z.o)
+ .debug_line    0x000d1742       0x2c ../../../../cpu/wl82/liba/common_lib.a(version.z.o)
+ .debug_line    0x000d176e       0x2c ../../../../cpu/wl82/liba/wl_wifi_ap.a(version.z.o)
+ .debug_line    0x000d179a       0x2c ../../../../cpu/wl82/liba/lwip_2_2_0.a(version.z.o)
+ .debug_line    0x000d17c6       0x2c ../../../../cpu/wl82/liba/stream_media_server.a(version.z.o)
+ .debug_line    0x000d17f2       0x2c ../../../../cpu/wl82/liba/libmbedtls_3_4_0.a(version.z.o)
+ .debug_line    0x000d181e       0x2c ../../../../cpu/wl82/liba/iperf.a(version.z.o)
+ .debug_line    0x000d184a       0x2c ../../../../cpu/wl82/liba/hsm.a(version.z.o)
+ .debug_line    0x000d1876       0x2c ../../../../cpu/wl82/liba/http_cli.a(version.z.o)
+ .debug_line    0x000d18a2       0x2c ../../../../cpu/wl82/liba/http_server.a(version.z.o)
+ .debug_line    0x000d18ce       0x2c ../../../../cpu/wl82/liba/json.a(version.z.o)
+ .debug_line    0x000d18fa       0x2c ../../../../cpu/wl82/liba/ftpserver_new.a(version.z.o)
+ .debug_line    0x000d1926       0x2c ../../../../cpu/wl82/liba/net_server.a(version.z.o)
+ .debug_line    0x000d1952       0x2c ../../../../cpu/wl82/liba/video_dec_server.a(version.z.o)
+ .debug_line    0x000d197e       0x2c ../../../../cpu/wl82/liba/ui.a(version.z.o)
+ .debug_line    0x000d19aa       0x2c ../../../../cpu/wl82/liba/res.a(version.z.o)
+ .debug_line    0x000d19d6       0x2c ../../../../cpu/wl82/liba/font.a(version.z.o)
+ .debug_line    0x000d1a02       0x2c ../../../../cpu/wl82/liba/ui_draw.a(version.z.o)
+
+.debug_aranges  0x00000000       0x60
+ .debug_aranges
+                0x00000000       0x20 ../../../../cpu/wl82/liba/system.a(port_asm.S.o)
+ .debug_aranges
+                0x00000020       0x20 ../../../../cpu/wl82/liba/system.a(movable.S.o)
+ .debug_aranges
+                0x00000040       0x20 ../../../../cpu/wl82/liba/cpu.a(startup.S.o)

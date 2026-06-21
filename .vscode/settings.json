@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "*.inc": "c",
+        "audio_dev.h": "c",
+        "queue": "c",
+        "stack": "c",
+        "random": "c",
+        "app_config.h": "c",
+        "adkey.h": "c"
+    }
+}

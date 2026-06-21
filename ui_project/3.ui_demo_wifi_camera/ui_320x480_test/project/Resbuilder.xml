@@ -1,0 +1,307 @@
+<?xml version='2.0' encoding='UTF-8'?>
+<Resbuilder>
+        <Items>
+                <LanguageList>
+                        <language_name LANG="Chinese_Simplified">简体中文</language_name>
+                        <language_name LANG="Chinese_Traditional">繁体中文</language_name>
+                        <language_name LANG="Japanese">日语</language_name>
+                        <language_name LANG="Korean">韩语</language_name>
+                        <language_name LANG="English">英语</language_name>
+                        <language_name LANG="French">法语</language_name>
+                        <language_name LANG="German">德语</language_name>
+                        <language_name LANG="Italian">意大利语</language_name>
+                        <language_name LANG="Dutch">荷兰语</language_name>
+                        <language_name LANG="Portuguese">葡萄牙语</language_name>
+                        <language_name LANG="Spanish">西班牙语</language_name>
+                        <language_name LANG="Swedish">瑞典语</language_name>
+                        <language_name LANG="Czech">捷克语</language_name>
+                        <language_name LANG="Danish">丹麦语</language_name>
+                        <language_name LANG="Polish">波兰语</language_name>
+                        <language_name LANG="Russian">俄国语</language_name>
+                        <language_name LANG="Turkey">土耳其语</language_name>
+                        <language_name LANG="Hebrew">希伯来语</language_name>
+                        <language_name LANG="Thai">泰语</language_name>
+                        <language_name LANG="Hungarian">匈牙利语</language_name>
+                        <language_name LANG="Romanian">罗马尼亚语</language_name>
+                        <language_name LANG="Arabic">阿拉伯语</language_name>
+                </LanguageList>
+                <Fonts>
+                        <font00 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-32" lfFaceName="Cambria" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font01 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-32" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font02 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-32" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font03 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-32" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font04 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-32" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font05 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-32" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font06 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font07 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font08 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font09 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font10 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font11 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font12 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font13 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font14 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font15 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font16 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font17 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font18 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font19 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font20 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                        <font21 lfWidth="0" lfEscapement="0" lfItalic="0" lfOutPrecision="0" lfQuality="0" lfWeight="400" lfStrikeOut="0" lfCharSet="134" lfPitchAndFamily="2" lfHeight="-16" lfFaceName="宋体" lfOrientation="0" lfUnderline="0" lfClipPrecision="0"/>
+                </Fonts>
+                <endian>LITTLEENDIAN</endian>
+                <paneltype>TFTPANEL</paneltype>
+                <picture_path>NULL</picture_path>
+                <excel_path>多国语言_watch.xls</excel_path>
+                <PageList>
+                        <Page id="0">
+                                <ColorList>
+                                        <Color>D9EE94</Color>
+                                        <Color>D2EE45</Color>
+                                        <Color>FFFFFF</Color>
+                                        <Color>C5C8C1</Color>
+                                        <Color>0000FF</Color>
+                                        <Color>FF007F</Color>
+                                        <Color>FF0000</Color>
+                                        <Color>000000</Color>
+                                </ColorList>
+                                <PictureList>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat30.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl9.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\switch.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn2.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn15.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl5.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl3.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\REC_1MIN.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat50.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h8.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn6.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat90.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\mic_on.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\MODE_CAP.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h1.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s5.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\rec_gap.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl6.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat_charge.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl0.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\mic_off.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn13.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn12.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\REC_2MIN.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s1.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\REC_3MIN.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn3.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn7.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn0.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s7.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s6.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\图片\back.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h10.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat60.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h4.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat80.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\set.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl1.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn8.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn5.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl8.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h15.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s12.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl4.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\rec_sos_.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h12.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\NUM_d.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h7.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h14.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\clock2.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s15.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn9.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s13.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn4.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\rec_running.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s3.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s2.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h3.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s4.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\wifi_off.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h11.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s11.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat20.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h5.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\图标\red.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat40.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\sd_normal.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s9.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl7.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s10.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字大\dl2.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h2.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn1.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn14.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h9.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\SD.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s8.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h6.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h0.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\wifi_on.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\dec.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat100.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s14.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\h13.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn11.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat10.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\s0.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\电池图标\bat70.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\图标\black.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\ctrl_pic\mn10.png</Picture>
+                                </PictureList>
+                                <CellList/>
+                        </Page>
+                        <Page id="1">
+                                <ColorList>
+                                        <Color>D9EE94</Color>
+                                        <Color>FFFFFF</Color>
+                                        <Color>C5C8C1</Color>
+                                        <Color>FFFF00</Color>
+                                        <Color>FFF5E5</Color>
+                                        <Color>00FFFF</Color>
+                                        <Color>FF0000</Color>
+                                        <Color>000000</Color>
+                                        <Color>5500FF</Color>
+                                </ColorList>
+                                <PictureList>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\iconMenuGsensor.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\iconMenuLanguage.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\iconMenuAudio.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\iconMenuTV.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\图标\iconMenuImageQ.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\iconMenuVolume.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\iconms_num8.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\1.demo_need\iconMenuHZ.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\图标\iconMTMenu.png</Picture>
+                                </PictureList>
+                                <CellList>
+                                        <Cell>m13</Cell>
+                                        <Cell>m2</Cell>
+                                        <Cell>m3</Cell>
+                                        <Cell>m17</Cell>
+                                        <Cell>m10</Cell>
+                                        <Cell>m19</Cell>
+                                        <Cell>m11</Cell>
+                                        <Cell>m15</Cell>
+                                        <Cell>m9</Cell>
+                                </CellList>
+                        </Page>
+                        <Page id="2">
+                                <ColorList>
+                                        <Color>000000</Color>
+                                </ColorList>
+                                <PictureList>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\car_gif\1.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\car_gif\2.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\car_gif\3.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\car_gif\4.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\car_gif\5.png</Picture>
+                                </PictureList>
+                                <CellList/>
+                        </Page>
+                        <Page id="3">
+                                <ColorList>
+                                        <Color>C5C8C1</Color>
+                                        <Color>FF0000</Color>
+                                        <Color>5500FF</Color>
+                                        <Color>368FEE</Color>
+                                        <Color>000000</Color>
+                                        <Color>FFFFFF</Color>
+                                        <Color>FFFF7F</Color>
+                                        <Color>55FF7F</Color>
+                                        <Color>EEB7D2</Color>
+                                </ColorList>
+                                <PictureList/>
+                                <CellList>
+                                        <Cell>m9</Cell>
+                                </CellList>
+                        </Page>
+                        <Page id="4">
+                                <ColorList>
+                                        <Color>0000FF</Color>
+                                        <Color>FF0000</Color>
+                                        <Color>000000</Color>
+                                        <Color>FFFFFF</Color>
+                                        <Color>0055FF</Color>
+                                </ColorList>
+                                <PictureList/>
+                                <CellList>
+                                        <Cell>m18</Cell>
+                                        <Cell>m19</Cell>
+                                        <Cell>m4</Cell>
+                                        <Cell>m17</Cell>
+                                        <Cell>m20</Cell>
+                                </CellList>
+                        </Page>
+                        <Page id="5">
+                                <ColorList>
+                                        <Color>C5C8C1</Color>
+                                        <Color>FF007F</Color>
+                                        <Color>000000</Color>
+                                        <Color>FFFFFF</Color>
+                                        <Color>55AAA5</Color>
+                                        <Color>8A8A8A</Color>
+                                </ColorList>
+                                <PictureList>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-8.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-1.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-dian1.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-5.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-9.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-dian0.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-6.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-2.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-0.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-dian.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-3.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-4.png</Picture>
+                                        <Picture fmt="OSD16">D:\杰理\ac791\camera-AC79NN_SDK_V1.2.13\ui_project\3.ui_demo_wifi_camera\ui_320x480_test\project\config\数字小号\nub-s-7.png</Picture>
+                                </PictureList>
+                                <CellList/>
+                        </Page>
+                        <Page id="6">
+                                <ColorList>
+                                        <Color>000000</Color>
+                                        <Color>FFFFFF</Color>
+                                        <Color>FF0000</Color>
+                                </ColorList>
+                                <PictureList/>
+                                <CellList/>
+                        </Page>
+                        <Page id="7">
+                                <ColorList>
+                                        <Color>000000</Color>
+                                        <Color>8DEEDB</Color>
+                                        <Color>FFFFFF</Color>
+                                        <Color>FF0000</Color>
+                                        <Color>55FFFF</Color>
+                                </ColorList>
+                                <PictureList/>
+                                <CellList/>
+                        </Page>
+                </PageList>
+                <language>0x00000007</language>
+                <bmp_transparent_color>0x0000FFFF</bmp_transparent_color>
+                <png_background_color>0x0000FFFF</png_background_color>
+                <spec_color_list>NULL</spec_color_list>
+                <png2jpg_list>NULL</png2jpg_list>
+                <res>result</res>
+                <resfilename>result.bin</resfilename>
+                <headerfilename>result.h</headerfilename>
+                <image_compress_method>rle</image_compress_method>
+                <string_compress_method>none</string_compress_method>
+                <palette_type>rgb</palette_type>
+                <percent>100%</percent>
+                <excel_crc/>
+                <excel_row/>
+                <rotate>0</rotate>
+        </Items>
+</Resbuilder>

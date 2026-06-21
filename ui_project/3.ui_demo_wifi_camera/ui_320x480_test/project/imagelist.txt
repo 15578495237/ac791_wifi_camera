@@ -1,0 +1,2 @@
+4.png|F:/wl80/trunk/master/ui_project/3.ui_demo_wifi_camera/ui_320x480_test/project/config/photo/4.pngbaskslash equal zero else
+config/photo/4.png

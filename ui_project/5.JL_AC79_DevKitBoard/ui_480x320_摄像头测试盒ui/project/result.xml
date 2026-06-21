@@ -1,0 +1,73 @@
+﻿<?xml version="2.0" encoding="UTF-8"?>
+<Resbuilder>
+    <PageList>
+        <Page id="0">
+            <ColorList>
+                <Color id="0">55AAA5</Color>
+                <Color id="1">000000</Color>
+                <Color id="2">EEB7D2</Color>
+                <Color id="3">D9EE94</Color>
+            </ColorList>
+            <PictureList/>
+            <CellList/>
+        </Page>
+        <Page id="1">
+            <ColorList>
+                <Color id="0">55AAA5</Color>
+                <Color id="1">000000</Color>
+                <Color id="2">FFFFFF</Color>
+                <Color id="3">FF0000</Color>
+                <Color id="4">55AAFF</Color>
+            </ColorList>
+            <PictureList/>
+            <CellList>
+                <Cell id="1">m1</Cell>
+                <Cell id="2">m2</Cell>
+                <Cell id="3">m3</Cell>
+                <Cell id="4">m4</Cell>
+                <Cell id="5">m5</Cell>
+            </CellList>
+        </Page>
+        <Page id="2">
+            <ColorList>
+                <Color id="0">55AAA5</Color>
+                <Color id="1">D9EE94</Color>
+                <Color id="2">D2EE45</Color>
+                <Color id="3">000000</Color>
+                <Color id="4">8DEEDB</Color>
+            </ColorList>
+            <PictureList>
+                <Picture fmt="OSD16" id="1">C:\Users\ZPC20-015\Desktop\ui_project\3.ui_demo_wifi_camera\ui_320x240_test - 副本\project\config\232.png</Picture>
+            </PictureList>
+            <CellList/>
+        </Page>
+        <Page id="3">
+            <ColorList>
+                <Color id="0">55AAA5</Color>
+                <Color id="1">FF0000</Color>
+                <Color id="2">000000</Color>
+                <Color id="3">FFFFFF</Color>
+                <Color id="4">55AAFF</Color>
+                <Color id="5">D9EE94</Color>
+                <Color id="6">8DEEDB</Color>
+            </ColorList>
+            <PictureList/>
+            <CellList>
+                <Cell id="6">m6</Cell>
+                <Cell id="7">m7</Cell>
+                <Cell id="8">m8</Cell>
+                <Cell id="9">m9</Cell>
+                <Cell id="10">m10</Cell>
+            </CellList>
+        </Page>
+        <Page id="4">
+            <ColorList>
+                <Color id="0">55AAA5</Color>
+                <Color id="1">000000</Color>
+                <Color id="2">8DEEDB</Color>
+            </ColorList>
+            <PictureList/>
+            <CellList/>
+        </Page>
+    </PageList>
+</Resbuilder>
