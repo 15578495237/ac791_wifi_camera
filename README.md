@@ -1,0 +1,2 @@
+# ac791_wifi_camera
+wifi_camera工程，主要在开发板上验证lcd显示视频，wifi图传到app等功能
